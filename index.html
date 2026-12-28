@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kids' Bible Storybook</title>
+<meta name="claude:search" content="A children's Bible storybook for ages 3 to 6 that tells every Bible story in time order, in English and Swahili. Read the finished picture stories one at a time, switch language, and browse the full index of 478 stories, a timeline and eight family trees. Bright cartoon pictures with large, simple text. Also a bilingual Bible story reader, Biblia ya watoto.">
+<meta name="description" content="Every Bible story in time order for ages 3 to 6, in English and Swahili, with one picture for each story.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/plan.css">
+<link rel="stylesheet" href="css/reader.css">
+</head>
+<body>
+<div class="site">
+<header class="masthead">
+  <h1>The whole Bible, in order, for little ones</h1>
+  <p class="lead">Every story from Creation to the new creation, in English and Swahili, with one picture for each story.</p>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#read">Read</a>
+    <a href="#stories">All stories</a>
+    <a href="#trees">Family trees</a>
+    <a href="#about">About the book</a>
+  </nav>
+</header>
+
+<div class="view" id="v-read">
+  <div class="bar">
+    <div class="langs" id="langs" role="group" aria-label="Language">
+      <button type="button" data-l="both">Both</button>
+      <button type="button" data-l="en">English</button>
+      <button type="button" data-l="sw">Kiswahili</button>
+    </div>
+    <span class="ready" id="ready"></span>
+  </div>
+  <div id="story"></div>
+  <nav class="pager" id="pager" aria-label="Previous and next story"></nav>
+  <section>
+    <h2>Stories you can read now</h2>
+    <ul class="strip" id="strip"></ul>
+    <p class="ready">New stories are added in batches. The full list is under <a href="#stories">All stories</a>.</p>
+  </section>
+</div>
+
+<div class="view" id="v-stories" hidden>
+<section id="timeline">
+  <h2>The full timeline</h2>
+  <p>Each thin line is one story, placed at its date. The coloured bands are the 12 eras; tap one to jump to its stories. The left panel counts years from creation, using the ages in Genesis 5 and 11. The right panel uses ordinary BC and AD dates. Where lines pile up, many stories happened close together: the Exodus year and the three years of Jesus' ministry.</p>
+  <div class="key"><span>Old Testament</span><span class="n">New Testament</span></div>
+  <div class="tl"><svg id="tl" viewBox="0 0 1000 210" role="img" aria-label="Timeline of every story"></svg></div>
+</section>
+
+<section id="index">
+  <h2>Every story, numbered</h2>
+  <div class="controls">
+    <label for="q" class="count">Search by title, person or Bible reference</label>
+    <input id="q" type="search" placeholder="e.g. Elijah, Genesis 37, lost">
+    <div class="chips" id="chips"></div>
+    <span class="count" id="shown"></span>
+  </div>
+  <div id="list"></div>
+  <p class="count"><span class="tag p">parent-guided</span> told in full, with a longer teaching note for the parent reading it · <span class="tag u">date uncertain</span> the Bible gives no firm date · <span class="tag t">tree</span> jumps to the family tree · <span class="tag r">read it</span> opens the finished story</p>
+</section>
+</div>
+
+<div class="view" id="v-trees" hidden>
+<section>
+  <h2>Family trees</h2>
+  <p>Eight trees cover every place the Bible lists a family line. Each tree shows the stories it belongs to. Long straight lines of fathers and sons are written in one row with arrows.</p>
+  <div class="trees" id="treebox"></div>
+</section>
+</div>
+
+<div class="view" id="v-about" hidden>
+<section>
+  <h2>About the book</h2>
+  <p>This is a picture Bible for ages 3 to 6. It tells every story, numbered in the order it happened, and places each one on a timeline. Family trees show each family line that the Bible traces.</p>
+  <dl class="facts">
+    <div><dt>For</dt><dd>Ages 3–6</dd></div>
+    <div><dt>Stories</dt><dd><span id="f-total">–</span> in time order</dd></div>
+    <div><dt>Family trees</dt><dd><span id="f-trees">–</span></dd></div>
+    <div><dt>Languages</dt><dd>English + Swahili</dd></div>
+    <div><dt>Each story</dt><dd>1 picture, ~100 words</dd></div>
+  </dl>
+</section>
+<section>
+  <h2>How the book is told</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Question</th><th>Decision</th><th>What it changes</th></tr></thead>
+    <tbody>
+      <tr><td><b>Picture style</b></td><td>Cartoon</td><td>One cartoon look across all the stories. Main characters have fixed designs, so Abraham, Moses or Peter look the same every time they appear.</td></tr>
+      <tr><td><b>Swahili check</b></td><td>A Swahili speaker in the family</td><td>Every batch of Swahili is read and corrected by a person before it goes into the book.</td></tr>
+      <tr><td><b>Hard stories</b></td><td>Told as fully as possible, focused on the teaching</td><td>Parent-guided stories keep the full events and run longer than 100 words. Each ends with a "What God teaches us" note for the parent, so the story leads to its lesson.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section>
+  <h2>How each story gets made</h2>
+  <p>Stories move through the same six steps in batches of ten, about <span id="f-batches">–</span> batches in all. A person approves at two points, and nothing goes into the book without that sign-off.</p>
+  <ol class="steps">
+    <li><h3>Confirm the story</h3><span class="who">The family, from the index</span><p>Approve each era's list and dates before writing starts on it.</p></li>
+    <li><h3>Write it in English</h3><span class="who">Claude</span><p>About 100 words, short sentences, true to the passage, with one question to talk about and one line on what God teaches. Parent-guided stories are told in full and run longer.</p></li>
+    <li><h3>Put it in Swahili</h3><span class="who">Claude, then a person checks</span><p>Simple everyday Swahili a small child understands.</p></li>
+    <li><h3>Make the picture</h3><span class="who">Claude, with an image tool</span><p>One cartoon picture per story, using fixed character designs so everyone looks the same throughout.</p></li>
+    <li><h3>Check it</h3><span class="who">The family</span><p>Read each batch for faithfulness to Scripture, tone and Swahili.</p></li>
+    <li><h3>Lay out the page</h3><span class="who">Claude</span><p>Drop text and picture into the page layout and add it to this site and to the PDF.</p></li>
+  </ol>
+</section>
+<section>
+  <h2>The order of work</h2>
+  <p>At this size the book splits into six volumes. Each volume is finished and shared before the next one starts.</p>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Volume</th><th>Eras</th><th style="text-align:right">Stories</th><th>Includes</th></tr></thead>
+    <tbody id="vols"></tbody>
+  </table>
+  </div>
+  <p>Stories 1 to 6 were the pilot. They tested the cartoon style, the character designs and the Swahili on the children, and they are ready to read now.</p>
+</section>
+<section>
+  <h2>How the dates work</h2>
+  <ul class="notes">
+    <li>Genesis 1–11 is dated by adding up the ages in Genesis 5 and 11 (Hebrew text). This gives the flood in year 1656 and Abram's birth in year 1948 from creation. Other readings of these chapters exist; the order of stories stays the same either way.</li>
+    <li>From Abraham onward, dates follow one common conservative chronology: the Exodus in 1446 BC (from 1 Kings 6:1), David king in 1010 BC, Jerusalem's fall in 586 BC. Many scholars date the Exodus near 1260 BC instead, which would move eras 2–4 later.</li>
+    <li>All BC dates are approximate. Jesus' birth is placed about 5 BC and the cross in AD 30; some date the cross to AD 33.</li>
+    <li>Books with no story, such as Proverbs or the letters, appear once each at the time they were written, so every book of the Bible has a place on the line.</li>
+    <li>"Waiting four hundred years" is a bridge page between Malachi and Matthew, not a Bible passage.</li>
+  </ul>
+</section>
+</div>
+
+<p class="foot">Bible stories retold for young children. Pictures are original cartoon illustrations made for this book.</p>
+</div>
+<script src="js/data.js"></script>
+<script src="js/stories.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/reader.js"></script>
+</body>
+</html>
