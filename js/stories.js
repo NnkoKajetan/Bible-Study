@@ -156,3 +156,8 @@ window.STORIES = [
 ];
 window.STORY_IDS = {};
 window.STORIES.forEach(function (s) { window.STORY_IDS[s.id] = true; });
+// Later batches call this from their own file (stories-007-023.js and so on).
+window.addStories = function (list) {
+  list.forEach(function (s) { window.STORIES.push(s); window.STORY_IDS[s.id] = true; });
+  window.STORIES.sort(function (a, b) { return a.id - b.id; });
+};

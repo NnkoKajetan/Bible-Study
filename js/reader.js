@@ -17,7 +17,7 @@
     var i=S.indexOf(s), prev=S[i-1], next=S[i+1];
     box.innerHTML=
       '<article class="story" data-lang="'+lang+'">'+
-      '<figure><img src="'+esc(s.img)+'" width="1200" height="'+s.h+'" alt="'+esc(s.alt)+'"></figure>'+
+      (s.img?'<figure><img src="'+esc(s.img)+'" width="1200" height="'+s.h+'" alt="'+esc(s.alt)+'"></figure>':'<div class="nopic"><span lang="en">The picture for this story is not ready yet.</span><span lang="sw">Picha ya hadithi hii bado haijawa tayari.</span></div>')+
       '<div class="body">'+
       '<span class="eyebrow">Story '+s.id+' of '+KB.all.length+' · '+esc(m.r)+' · '+esc(KB.dateLabel(m))+'</span>'+
       '<h2><span lang="en">'+esc(s.en.title)+'</span><span lang="sw" class="sw">'+esc(s.sw.title)+'</span></h2>'+
@@ -52,7 +52,7 @@
   }
   // strip of ready stories
   document.getElementById("strip").innerHTML=S.map(function(s){
-    return '<li><a href="#story-'+s.id+'"><img src="'+esc(s.img)+'" width="1200" height="'+s.h+'" alt="" loading="lazy"><span><span class="n">'+s.id+'.</span> '+esc(s.en.title)+'</span></a></li>';
+    return '<li><a href="#story-'+s.id+'">'+(s.img?'<img src="'+esc(s.img)+'" width="1200" height="'+s.h+'" alt="" loading="lazy">':'<span class="ph" aria-hidden="true">'+s.id+'</span>')+'<span><span class="n">'+s.id+'.</span> '+esc(s.en.title)+'</span></a></li>';
   }).join("");
   document.getElementById("ready").textContent=S.length+" of "+KB.all.length+" stories ready to read";
   document.getElementById("langs").addEventListener("click",function(e){var b=e.target.closest("button");if(b)setLang(b.getAttribute("data-l"))});
