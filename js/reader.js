@@ -110,11 +110,13 @@
     var c=1;pages.forEach(function(p){p.from=c;if(p.t)c+=sentences(p.t).length});
     at=Math.min(at,pages.length-1);
     // The pictures of the story: "img", or a list "pics" of {img,h,alt,from}, where "from" is the first paragraph it shows (0, 1, 2...).
+    // "at" can say what to keep in the middle in each move of that picture: [across 0-1, down 0-1, zoom].
     pics=s.pics||(s.img?[{img:s.img,h:s.h,alt:s.alt,from:0}]:[]);
-    var start=0;
+    var start=0, view=null;
     shots=pages.map(function(p,i){
-      if(pics.some(function(x){return x.from===i}))start=i;
+      pics.forEach(function(x){if(x.from===i){start=i;view=x.at}});
       var m=t.text.length-1, x;
+      if(view&&p.k==="text"&&view[i-start])return {mid:view[i-start]};
       if(i===start||p.k==="teach"||p.k==="end")return [.5,.5,1];
       if(p.k==="ask")return [.5,.4,1.3];
       if(pics.length>1)return [l==="ar"?.7:.3,.4,1.18];
@@ -123,7 +125,7 @@
     });
     $("v-read").style.setProperty("--g",KB.ground[meta[id].era]);
     $("book").innerHTML='<div class="cover"><i class="stack"></i><i class="stack z"></i><div class="spread"'+attr(l)+'>'+
-      '<div class="pic">'+pics.map(function(x){return '<img src="'+esc(x.img)+'" alt="'+esc(x.alt||"")+'">'}).join("")+'</div>'+
+      '<div class="pic">'+pics.map(function(x){return '<img src="'+esc(x.img)+'" alt="'+esc(x.alt||"")+'">'}).join("")+(pics.length?'':'<svg class="none" viewBox="0 0 24 24" aria-hidden="true">'+STAR+'</svg>')+'</div>'+
       '<div class="page"><div class="flow" id="page" tabindex="0">'+pages.map(function(p,i){
         var h="";
         if(p.k==="end")h='<svg class="big" viewBox="0 0 24 24" aria-hidden="true">'+STAR+'</svg><h2>'+esc(T.end)+'</h2>'+(nx?stop(nx,true):'<p>'+esc(T.more)+'</p>');
@@ -163,6 +165,11 @@
   function camera(f){
     var i=Math.min(Math.floor(f),shots.length-1), a=shots[i], b=shots[Math.min(i+1,shots.length-1)], k=f-i, still=calm();
     k=k*k*(3-2*k);
+    function shot(q,x){
+      if(!q.mid)return q;
+      var m=q.mid, z=m[2], c=function(mid,all,part){return all*z-part<1?.5:Math.max(0,Math.min(1,(mid*all*z-part/2)/(all*z-part)))};
+      return [c(m[0],x.W,x.w),c(m[1],x.H,x.h),z];
+    }
     imgs.forEach(function(g,n){
       var x=boxes[n], from=pics[n].from, to=n+1<pics.length?pics[n+1].from:1e9;
       // a new picture fades in over the one before it while the words glide to its first paragraph
@@ -170,6 +177,7 @@
       g.style.visibility=f<from-.8||f>to?"hidden":"";
       // each picture moves only between its own shots
       var A=i<from?shots[from]:a, B=i+1<from?shots[from]:i+1>=to?A:b;
+      A=shot(A,x);B=shot(B,x);
       var v=still?[.5,.5,1]:A.map(function(y,j){return y+(B[j]-y)*k});
       g.style.transform="translate("+-(x.W*v[2]-x.w)*v[0]+"px,"+-(x.H*v[2]-x.h)*v[1]+"px) scale("+v[2]+")";
     });

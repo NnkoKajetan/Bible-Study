@@ -99,6 +99,7 @@ body.reading .langs{pointer-events:auto;background:var(--knob)}
 .stack.z{inset:8px 8px 7px 50%;border-radius:0 var(--r) var(--r) 0;transform:translateX(calc(var(--p,0)*-8px))}
 .spread{position:absolute;inset:8px 20px 13px;border-radius:var(--r);background:var(--card);overflow:hidden;box-shadow:0 1px 0 var(--edgeline),0 3px 0 var(--edge),0 4px 0 var(--edgeline)}
 .pic{position:absolute;inset-block:0;inset-inline-start:0;width:50%;overflow:hidden;background:var(--edge)}
+.pic:has(.none){display:grid;place-items:center;background:var(--g)}.none{width:34%;opacity:.5}
 .pic img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;will-change:transform}
 /* the crease: both pages bend down into the spine */
 .spread::after{content:"";position:absolute;inset-block:0;left:calc(50% - 70px);width:140px;pointer-events:none;z-index:3;
