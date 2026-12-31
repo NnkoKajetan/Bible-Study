@@ -8,7 +8,8 @@ from PIL import Image
 
 out = Path("img/small")
 out.mkdir(exist_ok=True)
-for src in sorted(Path("img").glob("*.jpg")):
+# 17a.jpg, 17b.jpg and so on are extra scenes inside a story; the path does not show them
+for src in sorted(Path("img").glob("[0-9][0-9]*[0-9].jpg")):
     dst = out / src.name
     if dst.exists() and dst.stat().st_mtime >= src.stat().st_mtime:
         continue

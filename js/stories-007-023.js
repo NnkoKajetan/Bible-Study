@@ -363,6 +363,12 @@ window.addStories([
  },
  {
   id: 17, img: "img/17.jpg", h: 900,
+  // Trial: three pictures in one story. "from" is the first paragraph a picture shows; "at" is what stays in the middle.
+  pics: [
+   { img: "img/17a.jpg", h: 900, from: 0, alt: `The ark rests on top of a rocky mountain. Water runs down around it, and the sun breaks through the clouds.` },
+   { img: "img/17b.jpg", h: 900, from: 1, at: [[.8, .5, 1], [.38, .5, 1.05]], alt: `Noah holds a white dove at the window of the ark. Far away, a black raven flies over the water.` },
+   { img: "img/17.jpg", h: 900, from: 3, at: [[.44, .5, 1], [.68, .4, 1.15]], alt: `Noah reaches out from the window of the ark to a white dove that carries a green olive leaf.` }
+  ],
   alt: `Noah reaches out from the window of the ark to a white dove that carries a green olive leaf.`,
   en: {
    title: `The raven and the dove`,
