@@ -1,7 +1,7 @@
 // Stories 83 to 127: era 3, Moses and the journey (Exodus to Deuteronomy).
 window.addStories([
  {
-  id: 83,
+  id: 83, img: "img/83.jpg", h: 900,
   alt: `Israelite men and women carry heavy bricks in the hot sun in Egypt. An Egyptian guard points and gives orders. Tall buildings rise behind them.`,
   en: {
    title: `God's people become slaves`,
@@ -38,7 +38,7 @@ window.addStories([
   }
  },
  {
-  id: 84,
+  id: 84, img: "img/84.jpg", h: 900,
   alt: `A baby lies in a basket among green reeds by a river. An Egyptian princess kneels and smiles at him. His big sister watches from behind the reeds.`,
   en: {
    title: `Baby Moses in a basket`,
@@ -78,7 +78,7 @@ window.addStories([
   }
  },
  {
-  id: 85,
+  id: 85, img: "img/85.jpg", h: 900,
   alt: `Young Moses, in a brown robe, pours water for sheep at a stone well in the desert. Several young women smile and hold water jars.`,
   en: {
    title: `Moses runs to Midian`,
@@ -118,7 +118,7 @@ window.addStories([
   }
  },
  {
-  id: 86,
+  id: 86, img: "img/86.jpg", h: 900,
   alt: `Moses, with a brown beard and a staff, kneels barefoot before a green bush full of bright flames. His sandals lie beside him, and sheep stand behind.`,
   en: {
    title: `The burning bush`,
@@ -158,7 +158,7 @@ window.addStories([
   }
  },
  {
-  id: 87,
+  id: 87, img: "img/87.jpg", h: 900,
   alt: `Moses with his staff and Aaron in a white robe stand before Pharaoh, who sits on a golden throne and frowns.`,
   en: {
    title: `"Let my people go"`,
@@ -198,7 +198,7 @@ window.addStories([
   }
  },
  {
-  id: 88,
+  id: 88, img: "img/88.jpg", h: 900,
   alt: `Many green frogs hop over the floor, the table and the throne of Pharaoh's palace. Pharaoh lifts his feet and looks upset. Moses and Aaron stand at the door.`,
   en: {
    title: `Water to blood, frogs and gnats`,
@@ -235,7 +235,7 @@ window.addStories([
   }
  },
  {
-  id: 89,
+  id: 89, img: "img/89.jpg", h: 900,
   alt: `Large hail falls from dark clouds on a field in Egypt, and a big swarm of locusts flies over the grain. Moses holds up his staff on a hill.`,
   en: {
    title: `Flies, sick animals, sores, hail, locusts, darkness`,
@@ -315,7 +315,7 @@ window.addStories([
   }
  },
  {
-  id: 91,
+  id: 91, img: "img/91.jpg", h: 900,
   alt: `At dusk a long line of people, sheep and donkeys walks through the desert. A tall pillar of glowing fire and cloud goes in front of them.`,
   en: {
    title: `The pillar of cloud and fire`,
