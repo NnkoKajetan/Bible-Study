@@ -2,6 +2,11 @@
 window.addStories([
  {
   id: 83, img: "img/83.jpg", h: 900,
+  pics: [
+   { img: "img/83a.jpg", h: 900, from: 0, alt: `A very big, happy Israelite family of grandparents, parents and many children eats together outside a small house in green Egypt.` },
+   { img: "img/83.jpg", h: 900, from: 2, alt: `Israelite men and women carry heavy bricks in the hot sun in Egypt. An Egyptian guard points and gives orders. Tall buildings rise behind them.` },
+   { img: "img/83b.jpg", h: 900, from: 3, alt: `Two brave Israelite midwives in simple dresses smile and hold two newborn babies wrapped in cloth, beside a happy mother.` }
+  ],
   alt: `Israelite men and women carry heavy bricks in the hot sun in Egypt. An Egyptian guard points and gives orders. Tall buildings rise behind them.`,
   en: {
    title: `God's people become slaves`,
@@ -39,6 +44,11 @@ window.addStories([
  },
  {
   id: 84, img: "img/84.jpg", h: 900,
+  pics: [
+   { img: "img/84a.jpg", h: 900, from: 0, alt: `An Israelite mother puts her baby gently into a basket at the edge of a river. Her daughter Miriam, in a red dress, helps her.` },
+   { img: "img/84.jpg", h: 900, from: 2, alt: `A baby lies in a basket among green reeds by a river. An Egyptian princess kneels and smiles at him. His big sister watches from behind the reeds.` },
+   { img: "img/84b.jpg", h: 900, from: 3, alt: `The girl Miriam, in a red dress, brings her mother to the smiling Egyptian princess, who holds the baby in her arms.` }
+  ],
   alt: `A baby lies in a basket among green reeds by a river. An Egyptian princess kneels and smiles at him. His big sister watches from behind the reeds.`,
   en: {
    title: `Baby Moses in a basket`,
@@ -79,6 +89,11 @@ window.addStories([
  },
  {
   id: 85, img: "img/85.jpg", h: 900,
+  pics: [
+   { img: "img/85a.jpg", h: 900, from: 0, alt: `Young Moses, in white Egyptian clothes, stands at a palace window and looks sadly at slaves who carry bricks.` },
+   { img: "img/85.jpg", h: 900, from: 3, alt: `Young Moses, in a brown robe, pours water for sheep at a stone well in the desert. Several young women smile and hold water jars.` },
+   { img: "img/85b.jpg", h: 900, from: 4, alt: `Moses sits by a fire outside a tent and eats with old Jethro in a grey robe and Jethro's daughters. Zipporah, in a blue dress, smiles at him.` }
+  ],
   alt: `Young Moses, in a brown robe, pours water for sheep at a stone well in the desert. Several young women smile and hold water jars.`,
   en: {
    title: `Moses runs to Midian`,
@@ -119,6 +134,11 @@ window.addStories([
  },
  {
   id: 86, img: "img/86.jpg", h: 900,
+  pics: [
+   { img: "img/86a.jpg", h: 900, from: 0, alt: `Moses walks with his staff behind a flock of sheep near a high rocky mountain. A small light glows far away.` },
+   { img: "img/86.jpg", h: 900, from: 1, alt: `Moses, with a brown beard and a staff, kneels barefoot before a green bush full of bright flames. His sandals lie beside him, and sheep stand behind.` },
+   { img: "img/86b.jpg", h: 900, from: 4, alt: `Moses holds a brown snake gently by the tail near the glowing bush, and the snake is turning back into a wooden staff.` }
+  ],
   alt: `Moses, with a brown beard and a staff, kneels barefoot before a green bush full of bright flames. His sandals lie beside him, and sheep stand behind.`,
   en: {
    title: `The burning bush`,
@@ -159,6 +179,11 @@ window.addStories([
  },
  {
   id: 87, img: "img/87.jpg", h: 900,
+  pics: [
+   { img: "img/87a.jpg", h: 900, from: 0, alt: `Moses and his older brother Aaron hug each other with joy on a desert road.` },
+   { img: "img/87.jpg", h: 900, from: 2, alt: `Moses with his staff and Aaron in a white robe stand before Pharaoh, who sits on a golden throne and frowns.` },
+   { img: "img/87b.jpg", h: 900, from: 3, alt: `Tired Israelite slaves gather straw in a hot field, and an Egyptian guard points at a tall pile of bricks.` }
+  ],
   alt: `Moses with his staff and Aaron in a white robe stand before Pharaoh, who sits on a golden throne and frowns.`,
   en: {
    title: `"Let my people go"`,
@@ -199,6 +224,11 @@ window.addStories([
  },
  {
   id: 88, img: "img/88.jpg", h: 900,
+  pics: [
+   { img: "img/88a.jpg", h: 900, from: 0, alt: `Aaron touches the river with his staff, and the water turns red. Moses stands beside him, and surprised Egyptians look at the river.` },
+   { img: "img/88.jpg", h: 900, from: 2, alt: `Many green frogs hop over the floor, the table and the throne of Pharaoh's palace. Pharaoh lifts his feet and looks upset. Moses and Aaron stand at the door.` },
+   { img: "img/88b.jpg", h: 900, from: 3, alt: `Clouds of tiny gnats fly around Pharaoh's helpers and their animals. The helpers wave their hands and look worried.` }
+  ],
   alt: `Many green frogs hop over the floor, the table and the throne of Pharaoh's palace. Pharaoh lifts his feet and looks upset. Moses and Aaron stand at the door.`,
   en: {
    title: `Water to blood, frogs and gnats`,
@@ -236,6 +266,11 @@ window.addStories([
  },
  {
   id: 89, img: "img/89.jpg", h: 900,
+  pics: [
+   { img: "img/89a.jpg", h: 900, from: 0, alt: `Many flies fill an Egyptian house, and a family covers their heads with cloth.` },
+   { img: "img/89.jpg", h: 900, from: 2, alt: `Large hail falls from dark clouds on a field in Egypt, and a big swarm of locusts flies over the grain. Moses holds up his staff on a hill.` },
+   { img: "img/89b.jpg", h: 900, from: 3, alt: `Outside it is very dark over the Egyptian city. In one small Israelite house a family sits together in warm lamp light.` }
+  ],
   alt: `Large hail falls from dark clouds on a field in Egypt, and a big swarm of locusts flies over the grain. Moses holds up his staff on a hill.`,
   en: {
    title: `Flies, sick animals, sores, hail, locusts, darkness`,
@@ -275,7 +310,12 @@ window.addStories([
   }
  },
  {
-  id: 90,
+  id: 90, img: "img/90.jpg", h: 900,
+  pics: [
+   { img: "img/90a.jpg", h: 900, from: 0, alt: `An Israelite father and his little son lead one white lamb home to their house in the evening.` },
+   { img: "img/90.jpg", h: 900, from: 2, alt: `At night a family stands around a table with roast lamb and flat bread, dressed for a journey. Red marks are on the wooden door frame, and a full moon shines outside.` },
+   { img: "img/90b.jpg", h: 900, from: 4, alt: `In the early morning many happy Israelite families walk out of the gate of an Egyptian city with bags, sheep and donkeys. Moses walks in front.` }
+  ],
   alt: `At night a family stands around a table with roast lamb and flat bread, dressed for a journey. Red marks are on the wooden door frame, and a full moon shines outside.`,
   en: {
    title: `The first Passover`,
@@ -316,6 +356,11 @@ window.addStories([
  },
  {
   id: 91, img: "img/91.jpg", h: 900,
+  pics: [
+   { img: "img/91a.jpg", h: 900, from: 0, alt: `Many Israelite families with children, sheep and cows walk out of Egypt with bags on their backs.` },
+   { img: "img/91.jpg", h: 900, from: 2, alt: `At dusk a long line of people, sheep and donkeys walks through the desert. A tall pillar of glowing fire and cloud goes in front of them.` },
+   { img: "img/91b.jpg", h: 900, from: 4, alt: `At night the families sleep in tents in the desert, and a tall pillar of warm fire shines over them.` }
+  ],
   alt: `At dusk a long line of people, sheep and donkeys walks through the desert. A tall pillar of glowing fire and cloud goes in front of them.`,
   en: {
    title: `The pillar of cloud and fire`,
@@ -356,6 +401,10 @@ window.addStories([
  },
  {
   id: 92, img: "img/92.jpg", h: 900,
+  pics: [
+   { img: "img/92.jpg", h: 900, from: 0, alt: `Moses holds up his staff. The sea stands like two tall blue walls, with fish inside, and many families walk between them on dry ground.` },
+   { img: "img/92b.jpg", h: 900, from: 4, alt: `Moses stands on the shore with his hand lifted, and the sea closes with big waves. The people behind him are safe.` }
+  ],
   alt: `Moses holds up his staff. The sea stands like two tall blue walls, with fish inside, and many families walk between them on dry ground.`,
   en: {
    title: `Crossing the Red Sea`,
@@ -396,6 +445,11 @@ window.addStories([
  },
  {
   id: 93, img: "img/93.jpg", h: 900,
+  pics: [
+   { img: "img/93a.jpg", h: 900, from: 0, alt: `Many Israelite families stand safely on the beach, hug each other and look back at the calm blue sea.` },
+   { img: "img/93.jpg", h: 900, from: 2, alt: `Miriam, in a red dress, dances by the sea and plays a tambourine. Many women dance with her, and Moses lifts his hands and sings.` },
+   { img: "img/93b.jpg", h: 900, from: 3, alt: `Moses and many people lift their hands and sing together to God by the sea at sunset.` }
+  ],
   alt: `Miriam, in a red dress, dances by the sea and plays a tambourine. Many women dance with her, and Moses lifts his hands and sings.`,
   en: {
    title: `Moses and Miriam sing`,
@@ -432,7 +486,12 @@ window.addStories([
   }
  },
  {
-  id: 94,
+  id: 94, img: "img/94.jpg", h: 900,
+  pics: [
+   { img: "img/94a.jpg", h: 900, from: 0, alt: `Tired and thirsty people walk through a dry, sandy desert under a hot sun. A child holds an empty water skin.` },
+   { img: "img/94.jpg", h: 900, from: 2, alt: `Moses stands beside a small pool in the desert, and a piece of wood floats on the water. A happy child drinks from cupped hands, and thirsty parents watch.` },
+   { img: "img/94b.jpg", h: 900, from: 4, alt: `People rest under many tall palm trees beside clear springs of water. Children play in the water.` }
+  ],
   alt: `Moses stands beside a small pool in the desert, and a piece of wood floats on the water. A happy child drinks from cupped hands, and thirsty parents watch.`,
   en: {
    title: `Bitter water made sweet`,
@@ -473,6 +532,11 @@ window.addStories([
  },
  {
   id: 95, img: "img/95.jpg", h: 900,
+  pics: [
+   { img: "img/95a.jpg", h: 900, from: 0, alt: `Hungry people sit in front of their tents in the desert and hold empty bowls. Moses listens to them.` },
+   { img: "img/95.jpg", h: 900, from: 2, alt: `In the morning, families gather small white flakes from the desert ground into baskets near their tents. Some brown birds walk among the tents.` },
+   { img: "img/95b.jpg", h: 900, from: 3, alt: `A mother gives round white flat bread to her happy children beside their tent in the morning.` }
+  ],
   alt: `In the morning, families gather small white flakes from the desert ground into baskets near their tents. Some brown birds walk among the tents.`,
   en: {
    title: `Manna and quail`,
@@ -513,6 +577,10 @@ window.addStories([
  },
  {
   id: 96, img: "img/96.jpg", h: 900,
+  pics: [
+   { img: "img/96b.jpg", h: 900, from: 0, alt: `Moses kneels alone among the rocks and prays with his hands lifted.` },
+   { img: "img/96.jpg", h: 900, from: 3, alt: `Moses hits a tall rock with his staff, and clear water rushes out. Children, parents and sheep run to drink.` }
+  ],
   alt: `Moses hits a tall rock with his staff, and clear water rushes out. Children, parents and sheep run to drink.`,
   en: {
    title: `Water from the rock`,
@@ -553,6 +621,11 @@ window.addStories([
  },
  {
   id: 97, img: "img/97.jpg", h: 900,
+  pics: [
+   { img: "img/97a.jpg", h: 900, from: 0, alt: `Moses, with his staff, talks to young Joshua, in a green tunic, who stands ready with other men near the tents.` },
+   { img: "img/97.jpg", h: 900, from: 3, alt: `On a hill, tired Moses sits on a stone with his arms up. Aaron holds up one arm and Hur holds up the other. The sun is setting.` },
+   { img: "img/97b.jpg", h: 900, from: 4, alt: `Joshua, in a green tunic, lifts his arm with joy, and Moses stands beside a small altar of stones.` }
+  ],
   alt: `On a hill, tired Moses sits on a stone with his arms up. Aaron holds up one arm and Hur holds up the other. The sun is setting.`,
   en: {
    title: `Moses' tired arms`,
@@ -592,7 +665,11 @@ window.addStories([
   }
  },
  {
-  id: 98,
+  id: 98, img: "img/98.jpg", h: 900,
+  pics: [
+   { img: "img/98a.jpg", h: 900, from: 0, alt: `Moses hugs old Jethro, in a grey robe. Zipporah, in a blue dress, and two young boys stand beside them and smile.` },
+   { img: "img/98.jpg", h: 900, from: 2, alt: `Old Jethro, in a grey robe, talks kindly to tired Moses outside a tent. A very long line of people waits.` }
+  ],
   alt: `Old Jethro, in a grey robe, talks kindly to tired Moses outside a tent. A very long line of people waits.`,
   en: {
    title: `Jethro's good advice`,
@@ -632,7 +709,7 @@ window.addStories([
   }
  },
  {
-  id: 99,
+  id: 99, img: "img/99.jpg", h: 900,
   alt: `A huge mountain is covered with cloud, smoke and lightning. Many people stand far below by their tents and look up. Moses walks toward the mountain.`,
   en: {
    title: `God comes down on Mount Sinai`,
