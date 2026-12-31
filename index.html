@@ -4,42 +4,60 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kids' Bible Storybook</title>
-<meta name="claude:search" content="A children's Bible storybook for ages 3 to 6 that tells every Bible story in time order, in English and Swahili. Read the finished picture stories one at a time, switch language, and browse the full index of 478 stories, a timeline and eight family trees. Bright cartoon pictures with large, simple text. Also a bilingual Bible story reader, Biblia ya watoto.">
+<meta name="claude:search" content="A children's Bible storybook for ages 3 to 6 that tells every Bible story in time order, in English and Swahili. Children tap a picture on a winding story path, then read or listen to the story one page at a time and collect a star. Grown-ups can browse the full index of 478 stories, a timeline and eight family trees. Bright cartoon pictures with large, simple text. Also a bilingual Bible story reader, Biblia ya watoto.">
 <meta name="description" content="Every Bible story in time order for ages 3 to 6, in English and Swahili, with one picture for each story.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="css/plan.css">
 <link rel="stylesheet" href="css/reader.css">
 </head>
 <body>
-<div class="site">
+<header class="top">
+  <a class="top-link" id="to-grown" href="#stories"><span lang="en">Grown-ups</span><span lang="sw">Wazazi</span></a>
+  <a class="round home" id="to-home" href="#home" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 10v9.5h4.5V14h3v5.5H18V10"/></svg></a>
+  <div class="langs" id="langs" role="group" aria-label="Language / Lugha">
+    <button type="button" data-l="en" lang="en">English</button>
+    <button type="button" data-l="sw" lang="sw">Kiswahili</button>
+    <button type="button" data-l="both"><span lang="en">Both</span><span lang="sw">Zote</span></button>
+  </div>
+</header>
+
+<!-- Home: the story path -->
+<main id="v-home">
+  <div class="sky">
+    <h1><span lang="en">Kids' Bible Storybook</span><span lang="sw">Hadithi za Biblia za Watoto</span></h1>
+    <a class="hero" id="hero"></a>
+  </div>
+  <nav class="lands" id="lands" hidden></nav>
+  <div id="path"></div>
+</main>
+
+<!-- One story, read a page at a time -->
+<main id="v-read" hidden>
+  <article class="book" id="book">
+    <figure id="pic"></figure>
+    <div class="page" id="page" aria-live="polite" tabindex="-1"></div>
+  </article>
+  <div class="turn">
+    <button type="button" class="round" id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6-7-7 7 7 7"/></svg></button>
+    <div class="mid">
+      <button type="button" class="listen" id="listen" hidden></button>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </div>
+    <button type="button" class="round go" id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></button>
+  </div>
+</main>
+
+<!-- For grown-ups: index, timeline, family trees, about -->
+<div class="site" id="v-grown" hidden>
 <header class="masthead">
-  <h1>The whole Bible, in order, for little ones</h1>
-  <p class="lead">Every story from Creation to the new creation, in English and Swahili, with one picture for each story.</p>
+  <h1>For grown-ups</h1>
+  <p class="lead">Every story from Creation to the new creation, in English and Swahili. <span id="ready"></span></p>
   <nav class="tabs" aria-label="Sections">
-    <a href="#read">Read</a>
     <a href="#stories">All stories</a>
     <a href="#trees">Family trees</a>
     <a href="#about">About the book</a>
   </nav>
 </header>
-
-<div class="view" id="v-read">
-  <div class="bar">
-    <div class="langs" id="langs" role="group" aria-label="Language">
-      <button type="button" data-l="both">Both</button>
-      <button type="button" data-l="en">English</button>
-      <button type="button" data-l="sw">Kiswahili</button>
-    </div>
-    <span class="ready" id="ready"></span>
-  </div>
-  <div id="story"></div>
-  <nav class="pager" id="pager" aria-label="Previous and next story"></nav>
-  <section>
-    <h2>Stories you can read now</h2>
-    <ul class="strip" id="strip"></ul>
-    <p class="ready">New stories are added in batches. The full list is under <a href="#stories">All stories</a>.</p>
-  </section>
-</div>
 
 <div class="view" id="v-stories" hidden>
 <section id="timeline">
@@ -83,13 +101,22 @@
   </dl>
 </section>
 <section>
+  <h2>Reading with a child</h2>
+  <ul class="notes">
+    <li>Tap a picture to open a story. The big arrows turn the page, and so does a swipe.</li>
+    <li>"Read to me" reads the story aloud and turns the pages. It uses the voices on your phone or computer, so it shows only when there is a voice for the language you chose. Many devices have no Swahili voice until you add one in the device settings.</li>
+    <li>A story gets a star when the child reaches the end. Stars are kept on this device only.</li>
+    <li>Stories marked "With a grown-up" have hard parts, such as a death. Read those together.</li>
+  </ul>
+</section>
+<section>
   <h2>How the book is told</h2>
   <div class="scroll">
   <table>
     <thead><tr><th>Question</th><th>Decision</th><th>What it changes</th></tr></thead>
     <tbody>
       <tr><td><b>Picture style</b></td><td>Cartoon</td><td>One cartoon look across all the stories. Main characters have fixed designs, so Abraham, Moses or Peter look the same every time they appear.</td></tr>
-      <tr><td><b>Swahili check</b></td><td>A Swahili speaker in the family</td><td>Every batch of Swahili is read and corrected by a person before it goes into the book.</td></tr>
+      <tr><td><b>Swahili check</b></td><td>A Swahili speaker in the family</td><td>The family can correct any story. New stories can go on this site before that check.</td></tr>
       <tr><td><b>Hard stories</b></td><td>Told as fully as possible, focused on the teaching</td><td>Parent-guided stories keep the full events and run longer than 100 words. Each ends with a "What God teaches us" note for the parent, so the story leads to its lesson.</td></tr>
     </tbody>
   </table>
@@ -97,11 +124,11 @@
 </section>
 <section>
   <h2>How each story gets made</h2>
-  <p>Stories move through the same six steps in batches of ten, about <span id="f-batches">–</span> batches in all. A person approves at two points, and nothing goes into the book without that sign-off.</p>
+  <p>Stories move through the same six steps in batches of ten, about <span id="f-batches">–</span> batches in all. The family decides when each era starts, and can correct any story after it is on this site.</p>
   <ol class="steps">
-    <li><h3>Confirm the story</h3><span class="who">The family, from the index</span><p>Approve each era's list and dates before writing starts on it.</p></li>
+    <li><h3>Confirm the story</h3><span class="who">The family, from the index</span><p>Say when writing can start on an era.</p></li>
     <li><h3>Write it in English</h3><span class="who">Claude</span><p>About 100 words, short sentences, true to the passage, with one question to talk about and one line on what God teaches. Parent-guided stories are told in full and run longer.</p></li>
-    <li><h3>Put it in Swahili</h3><span class="who">Claude, then a person checks</span><p>Simple everyday Swahili a small child understands.</p></li>
+    <li><h3>Put it in Swahili</h3><span class="who">Claude</span><p>Simple everyday Swahili a small child understands.</p></li>
     <li><h3>Make the picture</h3><span class="who">Claude, with an image tool</span><p>One cartoon picture per story, using fixed character designs so everyone looks the same throughout.</p></li>
     <li><h3>Check it</h3><span class="who">The family</span><p>Read each batch for faithfulness to Scripture, tone and Swahili.</p></li>
     <li><h3>Lay out the page</h3><span class="who">Claude</span><p>Drop text and picture into the page layout and add it to this site and to the PDF.</p></li>
@@ -130,7 +157,7 @@
 </section>
 </div>
 
-<p class="foot">Bible stories retold for young children. Pictures are original cartoon illustrations made for this book.</p>
+<p class="foot"><a href="#home">Back to the stories</a><br>Bible stories retold for young children. Pictures are original cartoon illustrations made for this book.</p>
 </div>
 <script src="js/data.js"></script>
 <script src="js/stories.js"></script>
