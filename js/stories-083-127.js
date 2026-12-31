@@ -355,7 +355,7 @@ window.addStories([
   }
  },
  {
-  id: 92,
+  id: 92, img: "img/92.jpg", h: 900,
   alt: `Moses holds up his staff. The sea stands like two tall blue walls, with fish inside, and many families walk between them on dry ground.`,
   en: {
    title: `Crossing the Red Sea`,
@@ -395,7 +395,7 @@ window.addStories([
   }
  },
  {
-  id: 93,
+  id: 93, img: "img/93.jpg", h: 900,
   alt: `Miriam, in a red dress, dances by the sea and plays a tambourine. Many women dance with her, and Moses lifts his hands and sings.`,
   en: {
    title: `Moses and Miriam sing`,
@@ -472,7 +472,7 @@ window.addStories([
   }
  },
  {
-  id: 95,
+  id: 95, img: "img/95.jpg", h: 900,
   alt: `In the morning, families gather small white flakes from the desert ground into baskets near their tents. Some brown birds walk among the tents.`,
   en: {
    title: `Manna and quail`,
@@ -512,7 +512,7 @@ window.addStories([
   }
  },
  {
-  id: 96,
+  id: 96, img: "img/96.jpg", h: 900,
   alt: `Moses hits a tall rock with his staff, and clear water rushes out. Children, parents and sheep run to drink.`,
   en: {
    title: `Water from the rock`,
@@ -552,8 +552,8 @@ window.addStories([
   }
  },
  {
-  id: 97,
-  alt: `On a hill, old Moses sits on a stone with his arms up. Aaron holds up one arm and Hur holds up the other. The sun is setting.`,
+  id: 97, img: "img/97.jpg", h: 900,
+  alt: `On a hill, tired Moses sits on a stone with his arms up. Aaron holds up one arm and Hur holds up the other. The sun is setting.`,
   en: {
    title: `Moses' tired arms`,
    text: [
