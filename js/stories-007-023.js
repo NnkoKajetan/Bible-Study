@@ -105,7 +105,7 @@ window.addStories([
   }
  },
  {
-  id: 11, img: null, h: 900,
+  id: 11, img: "img/11.jpg", h: 900,
   alt: `Enoch walks on a hill path at sunrise and smiles up at a warm golden light.`,
   en: {
    title: `Enoch walks with God`,
@@ -129,7 +129,7 @@ window.addStories([
   }
  },
  {
-  id: 12, img: null, h: 900,
+  id: 12, img: "img/12.jpg", h: 900,
   alt: `A happy father lifts baby Noah up in front of a small house. The mother stands next to them, with fields behind.`,
   en: {
    title: `Noah is born`,
@@ -153,7 +153,7 @@ window.addStories([
   }
  },
  {
-  id: 13, img: null, h: 900,
+  id: 13, img: "img/13.jpg", h: 900,
   alt: `People argue in a grey, crowded town. On a hill away from them, Noah kneels and prays in a beam of golden light.`,
   en: {
    title: `The world turns wicked`,
@@ -203,7 +203,7 @@ window.addStories([
   }
  },
  {
-  id: 15, img: null, h: 900,
+  id: 15, img: "img/15.jpg", h: 900,
   alt: `Pairs of elephants, giraffes, lions, zebras and birds walk up a ramp into the ark. Noah and his wife welcome them.`,
   en: {
    title: `The animals go into the ark`,
@@ -229,7 +229,7 @@ window.addStories([
   }
  },
  {
-  id: 16, img: null, h: 900,
+  id: 16, img: "img/16.jpg", h: 900,
   alt: `The ark floats on high waves in heavy rain under dark clouds. A warm light shines from its window.`,
   en: {
    title: `The great flood`,
@@ -255,7 +255,7 @@ window.addStories([
   }
  },
  {
-  id: 17, img: null, h: 900,
+  id: 17, img: "img/17.jpg", h: 900,
   alt: `Noah reaches out from the window of the ark to a white dove that carries a green olive leaf.`,
   en: {
    title: `The raven and the dove`,
@@ -283,7 +283,7 @@ window.addStories([
   }
  },
  {
-  id: 18, img: null, h: 900,
+  id: 18, img: "img/18.jpg", h: 900,
   alt: `Noah and his family kneel next to a stone altar on a green mountain. The ark rests behind them and animals walk out.`,
   en: {
    title: `Out of the ark; Noah thanks God`,
@@ -309,7 +309,7 @@ window.addStories([
   }
  },
  {
-  id: 19, img: null, h: 900,
+  id: 19, img: "img/19.jpg", h: 900,
   alt: `A bright rainbow crosses the sky above the ark on the mountain. Noah's family and the animals look up.`,
   en: {
    title: `The rainbow promise`,
@@ -335,7 +335,7 @@ window.addStories([
   }
  },
  {
-  id: 20, img: null, h: 900,
+  id: 20, img: "img/20.jpg", h: 900,
   alt: `Noah and his three grown sons work in a vineyard with purple grapes on a hill. Tents stand behind them.`,
   en: {
    title: `Noah's sons and the vineyard`,
@@ -363,7 +363,7 @@ window.addStories([
   }
  },
  {
-  id: 21, img: null, h: 900,
+  id: 21, img: "img/21.jpg", h: 900,
   alt: `Three family groups with camels, donkeys and carts travel in three directions across a wide land with rivers, mountains and the sea.`,
   en: {
    title: `The nations spread out`,
@@ -387,7 +387,7 @@ window.addStories([
   }
  },
  {
-  id: 22, img: null, h: 900,
+  id: 22, img: "img/22.jpg", h: 900,
   alt: `A very tall brick tower, not finished, rises to the clouds. The builders look confused and walk away in groups.`,
   en: {
    title: `The tower of Babel`,
@@ -415,7 +415,7 @@ window.addStories([
   }
  },
  {
-  id: 23, img: null, h: 900,
+  id: 23, img: "img/23.jpg", h: 900,
   alt: `A grandfather, a father and the boy Abram sit at an evening fire near the walls of the city of Ur, under the stars.`,
   en: {
    title: `From Shem to Abram: the family line`,
