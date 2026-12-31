@@ -11,11 +11,11 @@
 
   // Every word of the children's side, in each language.
   var W={
-    en:{title:"Kids' Bible Storybook",grown:"Grown-ups",more:"More stories are coming!",all:"For grown-ups: every story on a timeline",pair:"With a grown-up",ask:"Talk about it",teach:"What God teaches us",end:"The end. You got a star!",read:"Read to me",stop:"Stop",next:"Next page",back:"Page before",home:"All the stories",full:"Full screen",
+    en:{title:"Kids' Bible Storybook",grown:"Grown-ups",more:"More stories are coming!",all:"For grown-ups: every story on a timeline",pair:"With a grown-up",ask:"Talk about it",teach:"What God teaches us",end:"The end. You got a star!",read:"Read to me",stop:"Stop",next:"Go on",back:"Go back",home:"All the stories",full:"Full screen",
       lands:ERAS.map(function(e){return e.n})},
-    sw:{title:"Hadithi za Biblia za Watoto",grown:"Wazazi",more:"Hadithi nyingine zinakuja!",all:"Kwa wazazi: hadithi zote kwa mfuatano wa wakati",pair:"Pamoja na mtu mzima",ask:"Tuzungumze",teach:"Mungu anatufundisha nini",end:"Mwisho. Umepata nyota!",read:"Nisomee",stop:"Acha",next:"Ukurasa unaofuata",back:"Ukurasa uliopita",home:"Hadithi zote",full:"Skrini nzima",
+    sw:{title:"Hadithi za Biblia za Watoto",grown:"Wazazi",more:"Hadithi nyingine zinakuja!",all:"Kwa wazazi: hadithi zote kwa mfuatano wa wakati",pair:"Pamoja na mtu mzima",ask:"Tuzungumze",teach:"Mungu anatufundisha nini",end:"Mwisho. Umepata nyota!",read:"Nisomee",stop:"Acha",next:"Endelea",back:"Rudi nyuma",home:"Hadithi zote",full:"Skrini nzima",
       lands:["Hapo mwanzo","Familia ya Mungu yaanza","Kutoka Misri","Makao mapya","Wafalme na nyimbo","Manabii wasema","Mbali, kisha kurudi nyumbani","Yesu azaliwa","Yesu afundisha na kusaidia","Msalaba na kaburi tupu","Habari njema zaenea","Barua na ulimwengu mpya"]},
-    ar:{title:"قصص الكتاب المقدس للأطفال",grown:"للكبار",more:"قصص أخرى قادمة!",all:"للكبار: كل القصص على خط الزمن",pair:"مع شخص كبير",ask:"لنتحدث معًا",teach:"ماذا يعلّمنا الله",end:"النهاية. حصلت على نجمة!",read:"اقرأ لي",stop:"توقف",next:"الصفحة التالية",back:"الصفحة السابقة",home:"كل القصص",full:"ملء الشاشة",notyet:"هذه القصة ليست بالعربية بعد.",
+    ar:{title:"قصص الكتاب المقدس للأطفال",grown:"للكبار",more:"قصص أخرى قادمة!",all:"للكبار: كل القصص على خط الزمن",pair:"مع شخص كبير",ask:"لنتحدث معًا",teach:"ماذا يعلّمنا الله",end:"النهاية. حصلت على نجمة!",read:"اقرأ لي",stop:"توقف",next:"التالي",back:"السابق",home:"كل القصص",full:"ملء الشاشة",notyet:"هذه القصة ليست بالعربية بعد.",
       lands:["في البدء","بداية عائلة الله","الخروج من مصر","وطن جديد","ملوك وترانيم","الأنبياء يتكلمون","السبي والعودة إلى الوطن","ميلاد يسوع","يسوع يعلّم ويساعد","الصليب والقبر الفارغ","انتشار البشارة","الرسائل والعالم الجديد"]}
   };
   var STAR='<path class="star" d="m12 1.8 3.1 6.5 7.1.9-5.2 4.9 1.3 7.1L12 17.8l-6.3 3.4L7 14.1 1.8 9.2l7.1-.9z"/>';
@@ -99,69 +99,110 @@
   // ---------- the book ----------
   // tools/record.js splits the text the same way, so that a recording matches the page
   function sentences(t){return t.match(/[\s\S]+?(?:[.!?؟]+["'”’»)]*(?=\s|$)|$)/g).filter(Boolean)}
-  function say(l,t){return '<p class="say"'+attr(l)+'>'+sentences(t).map(function(x){return '<span>'+esc(x)+'</span>'}).join("")+'</p>'}
+  function say(l,t){return '<p class="say"'+attr(l)+'>'+sentences(t).map(function(x,i){return '<span style="--i:'+i+'">'+esc(x)+'</span>'}).join("")+'</p>'}
+  // The whole story is one column of words. The part being read (a "move") is dark, the rest is faint,
+  // and the picture beside it drifts to another place for every move.
   function open(id){
-    var s=byId[id], t=s[L(s)];
-    cur=id;save("kb-last",id);
+    var s=byId[id], l=L(s), t=s[l], T=W[l], nx;
+    cur=id;save("kb-last",id);nx=after();
     pages=t.text.map(function(x){return {k:"text",t:x}}).concat([{k:"ask",t:t.ask},{k:"teach",t:t.teach},{k:"end"}]);
-    // where each page starts in the list of recorded sentences; 0 is the title
+    // where each move starts in the list of recorded sentences; 0 is the title
     var c=1;pages.forEach(function(p){p.from=c;if(p.t)c+=sentences(p.t).length});
     at=Math.min(at,pages.length-1);
-    draw();
+    shots=pages.map(function(p,i){
+      var m=t.text.length-1, x=m?(i-1)/Math.max(1,m-1):.5;
+      if(!i||p.k==="teach"||p.k==="end")return [.5,.5,1];
+      if(p.k==="ask")return [.5,.4,1.3];
+      x=.08+.84*Math.min(1,x);
+      return [l==="ar"?1-x:x,i%2?.55:.3,i%2?1.22:1.38];
+    });
+    $("v-read").style.setProperty("--g",KB.ground[meta[id].era]);
+    $("book").innerHTML='<div class="cover"><i class="stack"></i><i class="stack z"></i><div class="spread"'+attr(l)+'>'+
+      '<div class="pic">'+(s.img?'<img src="'+esc(s.img)+'" alt="'+esc(s.alt||"")+'">':'')+'</div>'+
+      '<div class="page"><div class="flow" id="page" tabindex="0">'+pages.map(function(p,i){
+        var h="";
+        if(p.k==="end")h='<svg class="big" viewBox="0 0 24 24" aria-hidden="true">'+STAR+'</svg><h2>'+esc(T.end)+'</h2>'+(nx?stop(nx,true):'<p>'+esc(T.more)+'</p>');
+        else{
+          if(!i)h='<h2>'+esc(t.title)+'</h2>'+(guided(s)?'<span class="badge">'+PAIR+esc(T.pair)+'</span>':'')+(l!==lang?'<p class="ref"'+attr("ar")+'>'+esc(W.ar.notyet)+'</p>':'');
+          if(p.k!=="text")h='<h2>'+esc(T[p.k])+'</h2>';
+          h+=say(l,p.t);
+          if(p.k==="teach"&&l==="en")h+='<p class="ref">'+esc(meta[id].r)+'</p>';
+        }
+        return '<section class="move '+p.k+'" data-i="'+i+'">'+h+'</section>';
+      }).join("")+'</div></div></div></div>';
+    flow=$("page");moves=[].slice.call(flow.children);img=$("book").querySelector(".pic img");
+    flow.addEventListener("scroll",onflow,{passive:true});
+    // after a scroll by hand, settle on the nearest move, unless it is long and is being read
+    flow.addEventListener("scrollend",function(){if(!gliding&&moves[at].offsetHeight<flow.clientHeight*.94&&Math.abs(flow.scrollTop-stops[at])>2)glide(stops[at])});
+    ["wheel","touchstart","pointerdown"].forEach(function(e){flow.addEventListener(e,function(){gliding=0},{passive:true})});
+    flow.addEventListener("click",function(e){
+      var m=e.target.closest(".move");
+      if(m&&!e.target.closest("a")&&+m.getAttribute("data-i")!==at&&!String(getSelection()))go(+m.getAttribute("data-i"));
+    });
+    measure();mark();
   }
+  var flow, moves=[], stops=[], shots=[], img, box, gliding=0;
   function after(){return S[S.indexOf(byId[cur])+1]}
-  function draw(){
-    var s=byId[cur], p=pages[at], l=L(s), T=W[l], h="", nx=after();
-    if(p.k==="end"){
-      done[cur]=1;save("kb-done",Object.keys(done).join(","));
-      h='<svg class="big" viewBox="0 0 24 24" aria-hidden="true">'+STAR+'</svg><h2>'+esc(T.end)+'</h2>'+(nx?stop(nx,true):'<p>'+esc(T.more)+'</p>');
-    }else{
-      if(at===0)h='<h2>'+esc(s[l].title)+'</h2>'+(guided(s)?'<span class="badge">'+PAIR+esc(T.pair)+'</span>':'')+(l!==lang?'<p class="ref"'+attr("ar")+'>'+esc(W.ar.notyet)+'</p>':'');
-      if(p.k!=="text")h='<h2>'+esc(T[p.k])+'</h2>';
-      h+=say(l,p.t);
-      if(p.k==="teach"&&l==="en")h+='<p class="ref">'+esc(meta[cur].r)+'</p>';
-    }
-    $("book").innerHTML='<div class="spread'+(p.k==="end"?" finish":"")+'"'+attr(l)+'><div class="pic">'+(s.img?'<img src="'+esc(s.img)+'" width="1200" height="'+(s.h||892)+'" alt="'+esc(s.alt||"")+'">':'')+'</div>'+
-      '<div class="page" id="page" aria-live="polite"><div class="in">'+h+'</div></div><span class="folio">'+n(at+1)+'</span><i class="fold"></i></div>';
-    $("back").hidden=!at;
-    $("next").hidden=p.k==="end"&&!nx;
+  // where the column stands for each move: the move in the middle, or its first line on top if it is long
+  function measure(){
+    if($("v-read").hidden||!flow)return;
+    var H=flow.clientHeight, p=img&&img.parentNode, r=1200/((byId[cur]||{}).h||892);
+    stops=moves.map(function(m){return Math.max(0,m.offsetTop-Math.max(H*.06,(H-m.offsetHeight)/2))});
+    if(p){box={w:p.clientWidth,h:p.clientHeight};box.W=Math.max(box.w,box.h*r);box.H=box.W/r;img.style.width=box.W+"px";img.style.height=box.H+"px"}
+    flow.scrollTop=stops[at];camera(at);
+  }
+  // f is a place between moves, such as 1.4
+  function camera(f){
+    if(!img)return;
+    if(calm())f=0;
+    var i=Math.min(Math.floor(f),shots.length-1), a=shots[i], b=shots[Math.min(i+1,shots.length-1)], k=f-i;
+    k=k*k*(3-2*k);
+    var v=a.map(function(x,j){return x+(b[j]-x)*k});
+    img.style.transform="translate("+-(box.W*v[2]-box.w)*v[0]+"px,"+-(box.H*v[2]-box.h)*v[1]+"px) scale("+v[2]+")";
+  }
+  function calm(){return matchMedia("(prefers-reduced-motion:reduce)").matches}
+  function onflow(){
+    var y=flow.scrollTop, i=0, f;
+    while(i<stops.length-2&&y>=stops[i+1])i++;
+    f=Math.max(0,Math.min(stops.length-1,i+(y-stops[i])/Math.max(1,stops[i+1]-stops[i])));
+    camera(f);
+    if(!gliding&&Math.round(f)!==at){at=Math.round(f);hush();mark()}
+  }
+  function mark(){
+    moves.forEach(function(m,i){m.classList.toggle("on",i===at)});
+    var z=at===pages.length-1;
+    if(z&&!done[cur]){done[cur]=1;save("kb-done",Object.keys(done).join(","))}
+    $("book").style.setProperty("--p",at/(pages.length-1));
+    $("back").disabled=!at;
+    $("next").hidden=z&&!after();$("next").classList.toggle("on",z);
     voiceButton();
   }
-  // Turn a leaf: its front is the page we leave, its back is the page we go to.
-  function turn(by,keep){
+  // Glide the column to a height.
+  function glide(to){
+    var from=flow.scrollTop, me=gliding=Math.random()+1, box=flow, t0;
+    if(calm()){flow.scrollTop=to;setTimeout(function(){if(me===gliding)gliding=0},60);return}
+    requestAnimationFrame(function step(t){
+      if(me!==gliding||box!==flow)return;
+      t0=t0||t;var k=Math.min(1,(t-t0)/850);
+      flow.scrollTop=from+(to-from)*(k<.5?4*k*k*k:1-Math.pow(2-2*k,3)/2);
+      if(k<1)requestAnimationFrame(step);else setTimeout(function(){if(me===gliding)gliding=0},60);
+    });
+  }
+  function go(to,keep){
     if(!keep)hush();
-    var to=at+by;
     if(to<0)return;
     if(to>=pages.length){var nx=after();if(nx)location.hash="story-"+nx.id;return}
-    var book=$("book"), old=book.firstChild.cloneNode(true), leaf=book.querySelector(".leaf");
-    at=to;draw();
-    if(matchMedia("(prefers-reduced-motion:reduce)").matches||!book.animate)return;
-    var now=book.firstChild.cloneNode(true), dir=(rtl()&&old.dir==="rtl"?-1:1), one=matchMedia("(max-aspect-ratio:1/1)").matches;
-    [old,now].forEach(function(x){x.setAttribute("aria-hidden","true");[].forEach.call(x.querySelectorAll("[id]"),function(y){y.removeAttribute("id")})});
-    leaf=document.createElement("div");leaf.className="leaf"+(dir<0?" flip":"")+(one?" one":"");
-    // going on: the old page lifts away. Going back: the page we return to comes down again.
-    leaf.innerHTML='<div class="front"></div><div class="behind"></div>';
-    leaf.firstChild.appendChild(by>0?old:now);leaf.lastChild.appendChild(by>0?now:old);
-    book.appendChild(leaf);
-    var under=null;
-    if(by<0){under=old.cloneNode(true);under.classList.add("under");book.insertBefore(under,leaf)}
-    var a="rotateY(0deg)", z="rotateY("+(-180*dir)+"deg)";
-    var m=leaf.animate(by>0?[{transform:a},{transform:z}]:[{transform:z},{transform:a}],{duration:720,easing:"cubic-bezier(.45,.05,.25,1)"});
-    m.onfinish=m.oncancel=function(){leaf.remove();if(under)under.remove()};
+    at=to;mark();glide(stops[at]);
   }
-  $("next").addEventListener("click",function(){turn(1)});
-  $("back").addEventListener("click",function(){turn(-1)});
+  $("next").addEventListener("click",function(){go(at+1)});
+  $("back").addEventListener("click",function(){go(at-1)});
   document.addEventListener("keydown",function(e){
-    if($("v-read").hidden||e.altKey||e.ctrlKey||e.metaKey)return;
-    if(e.key==="ArrowRight")turn(rtl()?-1:1);else if(e.key==="ArrowLeft")turn(rtl()?1:-1);
+    if($("v-read").hidden||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+    var k=e.key, by=k==="ArrowDown"||k==="PageDown"?1:k==="ArrowUp"||k==="PageUp"?-1:k==="ArrowRight"?(rtl()?-1:1):k==="ArrowLeft"?(rtl()?1:-1):0;
+    if(by){e.preventDefault();go(at+by)}
   });
-  var tx=null,ty;
-  $("book").addEventListener("touchstart",function(e){tx=e.touches.length===1?e.touches[0].clientX:null;ty=e.touches[0].clientY},{passive:true});
-  $("book").addEventListener("touchend",function(e){
-    if(tx===null)return;
-    var dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty;tx=null;
-    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)turn((dx<0?1:-1)*(rtl()?-1:1));
-  });
+  var bt;window.addEventListener("resize",function(){clearTimeout(bt);bt=setTimeout(measure,80)});
+  if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener("loadingdone",function(){if(!gliding)measure()});
   $("full").hidden=!document.fullscreenEnabled;
   $("full").addEventListener("click",function(){
     if(document.fullscreenElement)document.exitFullscreen();
@@ -182,15 +223,21 @@
     b.innerHTML=reading?STOP+esc(W[lang].stop):EAR+esc(W[lang].read);
   }
   function hush(){run++;reading=0;if(au)au.pause();if(syn)syn.cancel();lit(null)}
-  function lit(x){[].forEach.call(document.querySelectorAll(".say .on"),function(y){y.className=""});if(x){x.className="on";x.scrollIntoView({block:"nearest"})}}
-  // after a page: turn it and go on, but stop at the question so the child can answer
+  function lit(x){[].forEach.call(document.querySelectorAll(".say .on"),function(y){y.className=""});
+    if(!x)return;
+    x.className="on";
+    // in a long move, follow the sentence down
+    var a=x.getBoundingClientRect(), b=flow.getBoundingClientRect();
+    if(a.bottom>b.bottom-b.height*.1||a.top<b.top)glide(flow.scrollTop+a.top-b.top-b.height*.2);
+  }
+  // after a move: glide to the next one and go on, but stop at the question so the child can answer
   function pageDone(me){
     lit(null);
-    if(pages[at].k==="text"){turn(1,true);setTimeout(function(){if(me===run)read()},900)}
+    if(pages[at].k==="text"){go(at+1,true);setTimeout(function(){if(me===run)read()},900)}
     else{reading=0;voiceButton()}
   }
   function read(){
-    var me=++run, l=L(byId[cur]), spans=[].slice.call(document.querySelectorAll("#page .say span")), rec=recording(), title=byId[cur][l].title;
+    var me=++run, l=L(byId[cur]), spans=[].slice.call(moves[at].querySelectorAll(".say span")), rec=recording(), title=byId[cur][l].title;
     reading=1;voiceButton();
     if(rec){
       var src="audio/"+l+"/"+("00"+cur).slice(-3)+".mp3", first=pages[at].from, a=at?first:0, z=first+spans.length-1;
