@@ -1,7 +1,7 @@
 // Stories 24 to 82: era 2, "God's family begins" (Genesis 11 to 50 and Job).
 window.addStories([
  {
-  id: 24,
+  id: 24, img: "img/24.jpg", h: 900,
   alt: `Old Terah, Abram, Sarai and young Lot walk with donkeys and sheep on a dusty road away from the walls of the city of Ur.`,
   en: {
    title: `Terah's family leaves Ur`,
@@ -27,7 +27,7 @@ window.addStories([
   }
  },
  {
-  id: 25,
+  id: 25, img: "img/25.jpg", h: 900,
   alt: `Abram and Sarai set out over the hills with camels, sheep and tents. A warm golden light shines on the road ahead.`,
   en: {
    title: `God calls Abram`,
@@ -53,7 +53,7 @@ window.addStories([
   }
  },
  {
-  id: 26,
+  id: 26, img: "img/26.jpg", h: 900,
   alt: `Abram and Sarai stand before Pharaoh in a bright Egyptian palace with painted pillars. Abram looks down, ashamed.`,
   en: {
    title: `Abram in Egypt`,
@@ -81,7 +81,7 @@ window.addStories([
   }
  },
  {
-  id: 27,
+  id: 27, img: "img/27.jpg", h: 900,
   alt: `Abram and Lot stand on a high hill. Lot points to a green valley with a river. Shepherds and many sheep are behind them.`,
   en: {
    title: `Abram and Lot go separate ways`,
@@ -107,7 +107,7 @@ window.addStories([
   }
  },
  {
-  id: 28,
+  id: 28, img: "img/28.jpg", h: 900,
   alt: `At night, Abram and his men lead Lot, his family and their sheep home along a hill path by torchlight. Everyone looks glad.`,
   en: {
    title: `Abram rescues Lot`,
@@ -133,7 +133,7 @@ window.addStories([
   }
  },
  {
-  id: 29,
+  id: 29, img: "img/29.jpg", h: 900,
   alt: `Melchizedek, a king with a kind face and a white robe, holds out bread and a cup to Abram in a green valley.`,
   en: {
    title: `Melchizedek blesses Abram`,
@@ -159,7 +159,7 @@ window.addStories([
   }
  },
  {
-  id: 30,
+  id: 30, img: "img/30.jpg", h: 900,
   alt: `Abram stands outside his tent at night and looks up in wonder at a sky full of bright stars.`,
   en: {
    title: `Count the stars`,
@@ -187,7 +187,7 @@ window.addStories([
   }
  },
  {
-  id: 31,
+  id: 31, img: "img/31.jpg", h: 900,
   alt: `Hagar sits by a spring in the desert and looks up. An angel in soft golden light speaks to her.`,
   en: {
    title: `Hagar and baby Ishmael`,
@@ -213,7 +213,7 @@ window.addStories([
   }
  },
  {
-  id: 32,
+  id: 32, img: "img/32.jpg", h: 900,
   alt: `Abraham kneels with his face near the ground in warm golden light. Sarah smiles at the door of the tent.`,
   en: {
    title: `New names: Abraham and Sarah`,
@@ -241,7 +241,7 @@ window.addStories([
   }
  },
  {
-  id: 33,
+  id: 33, img: "img/33.jpg", h: 900,
   alt: `Abraham serves bread and milk to three visitors under a big tree. Sarah laughs quietly behind the tent door.`,
   en: {
    title: `Three visitors`,
@@ -269,7 +269,7 @@ window.addStories([
   }
  },
  {
-  id: 34,
+  id: 34, img: "img/34.jpg", h: 900,
   alt: `Abraham stands on a hill at evening with his hands lifted in prayer. A city lies far below in the valley.`,
   en: {
    title: `Abraham prays for Sodom`,
@@ -295,7 +295,7 @@ window.addStories([
   }
  },
  {
-  id: 35,
+  id: 35, img: "img/35.jpg", h: 900,
   alt: `Lot and his two daughters hurry up a path toward a small town at sunrise. Far behind them, smoke rises from the valley.`,
   en: {
    title: `Sodom burns; Lot's wife looks back`,
@@ -327,7 +327,7 @@ window.addStories([
   }
  },
  {
-  id: 36,
+  id: 36, img: "img/36.jpg", h: 900,
   alt: `King Abimelech gives sheep and cattle to Abraham and Sarah in front of his palace. All three look at peace.`,
   en: {
    title: `Abraham and King Abimelech`,
@@ -355,7 +355,7 @@ window.addStories([
   }
  },
  {
-  id: 37,
+  id: 37, img: "img/37.jpg", h: 900,
   alt: `Lot sits alone and sad at the mouth of a cave in the mountains. His two daughters stand outside and look over the empty valley.`,
   en: {
    title: `Lot's daughters`,
@@ -383,7 +383,7 @@ window.addStories([
   }
  },
  {
-  id: 38,
+  id: 38, img: "img/38.jpg", h: 900,
   alt: `Old Abraham and Sarah laugh with joy. Sarah holds baby Isaac in a soft blanket at the door of the tent.`,
   en: {
    title: `Isaac is born`,
@@ -409,7 +409,7 @@ window.addStories([
   }
  },
  {
-  id: 39,
+  id: 39, img: "img/39.jpg", h: 900,
   alt: `Hagar gives water from a well to her son Ishmael in the desert. An angel's golden light shines above them.`,
   en: {
    title: `Hagar and Ishmael in the desert`,
@@ -437,8 +437,8 @@ window.addStories([
   }
  },
  {
-  id: 40,
-  alt: `Abraham and King Abimelech shake hands next to a stone well. Seven white lambs stand in a row beside them.`,
+  id: 40, img: "img/40.jpg", h: 900,
+  alt: `Abraham and King Abimelech shake hands next to a stone well. Seven white lambs stand in a row on the grass.`,
   en: {
    title: `The well at Beersheba`,
    text: [
@@ -463,8 +463,8 @@ window.addStories([
   }
  },
  {
-  id: 41,
-  alt: `Abraham hugs his son Isaac next to a stone altar on a mountain. A ram stands in a bush behind them, and golden light shines from above.`,
+  id: 41, img: "img/41.jpg", h: 900,
+  alt: `Abraham hugs his son Isaac next to a stone altar on a mountain. A ram stands by a bush, and golden light shines from above.`,
   en: {
    title: `Abraham and Isaac on the mountain`,
    text: [
@@ -495,7 +495,7 @@ window.addStories([
   }
  },
  {
-  id: 42,
+  id: 42, img: "img/42.jpg", h: 900,
   alt: `Old Abraham and Isaac stand quietly with flowers at the mouth of a cave in a field with green trees.`,
   en: {
    title: `Sarah dies; the cave of Machpelah`,
@@ -521,7 +521,7 @@ window.addStories([
   }
  },
  {
-  id: 43,
+  id: 43, img: "img/43.jpg", h: 900,
   alt: `Rebekah pours water from a jar for ten camels at a stone well. An old servant watches and gives thanks.`,
   en: {
    title: `A wife for Isaac`,
@@ -549,8 +549,8 @@ window.addStories([
   }
  },
  {
-  id: 44,
-  alt: `Isaac and Rebekah hold their twin babies. One baby is red and hairy. The other baby holds his brother's heel.`,
+  id: 44, img: "img/44.jpg", h: 900,
+  alt: `Isaac and Rebekah hold their twin babies and smile. One baby is red and hairy. The other baby has smooth skin.`,
   en: {
    title: `Twins: Esau and Jacob`,
    text: [
@@ -575,7 +575,7 @@ window.addStories([
   }
  },
  {
-  id: 45,
+  id: 45, img: "img/45.jpg", h: 900,
   alt: `Job sits on the ground in ashes and looks sad. Three friends sit quietly near him under a grey sky.`,
   en: {
    title: `Job loses everything`,
@@ -603,7 +603,7 @@ window.addStories([
   }
  },
  {
-  id: 46,
+  id: 46, img: "img/46.jpg", h: 900,
   alt: `Three friends point and talk to Job. Job sits in the ashes with his hands open and looks up at the sky.`,
   en: {
    title: `Job's friends talk`,
@@ -631,7 +631,7 @@ window.addStories([
   }
  },
  {
-  id: 47,
+  id: 47, img: "img/47.jpg", h: 900,
   alt: `Job kneels and looks up at a great swirling storm cloud full of golden light. An eagle, a wild horse and a mountain goat are on the hills.`,
   en: {
    title: `God speaks from the storm`,
@@ -659,8 +659,8 @@ window.addStories([
   }
  },
  {
-  id: 48,
-  alt: `Job, healthy and smiling, sits at a big meal with his wife, seven sons and three daughters. Many sheep and camels stand on the hills.`,
+  id: 48, img: "img/48.jpg", h: 900,
+  alt: `Job and his wife stand and smile before their tent with their seven sons and three daughters. Sheep and camels stand on the hills.`,
   en: {
    title: `God blesses Job again`,
    text: [
@@ -685,7 +685,7 @@ window.addStories([
   }
  },
  {
-  id: 49,
+  id: 49, img: "img/49.jpg", h: 900,
   alt: `Isaac and Ishmael, two grown brothers, stand side by side at the mouth of a cave in a quiet field at sunset.`,
   en: {
    title: `Abraham's last years`,
@@ -711,7 +711,7 @@ window.addStories([
   }
  },
  {
-  id: 50,
+  id: 50, img: "img/50.jpg", h: 900,
   alt: `Ishmael, a strong man with a grey beard, stands with his twelve sons near their tents and camels in the desert.`,
   en: {
    title: `Ishmael's twelve sons`,
@@ -737,7 +737,7 @@ window.addStories([
   }
  },
  {
-  id: 51,
+  id: 51, img: "img/51.jpg", h: 900,
   alt: `Tired Esau with red hair and a bow reaches for a bowl of red lentil soup. Jacob stands by the cooking pot.`,
   en: {
    title: `Esau sells his birthright for soup`,
@@ -765,7 +765,7 @@ window.addStories([
   }
  },
  {
-  id: 52,
+  id: 52, img: "img/52.jpg", h: 900,
   alt: `Isaac smiles as his men find fresh water in a new well. Sheep and goats come near to drink.`,
   en: {
    title: `Isaac digs the wells again`,
@@ -793,7 +793,7 @@ window.addStories([
   }
  },
  {
-  id: 53,
+  id: 53, img: "img/53.jpg", h: 900,
   alt: `Old blind Isaac sits on his bed and touches the hairy goatskin on Jacob's hands. Rebekah watches from behind a curtain.`,
   en: {
    title: `Jacob takes the blessing`,
@@ -821,7 +821,7 @@ window.addStories([
   }
  },
  {
-  id: 54,
+  id: 54, img: "img/54.jpg", h: 900,
   alt: `Jacob sleeps on the ground with a stone under his head. A bright golden stairway goes up to the stars, with angels walking on it.`,
   en: {
    title: `Jacob's ladder`,
@@ -847,7 +847,7 @@ window.addStories([
   }
  },
  {
-  id: 55,
+  id: 55, img: "img/55.jpg", h: 900,
   alt: `Jacob rolls a big round stone off a well. Rachel, a young shepherd girl, stands near with her sheep.`,
   en: {
    title: `Jacob meets Rachel at the well`,
@@ -875,7 +875,7 @@ window.addStories([
   }
  },
  {
-  id: 56,
+  id: 56, img: "img/56.jpg", h: 900,
   alt: `At a wedding feast, Jacob looks surprised as the bride lifts her veil and he sees that she is Leah. Laban stands behind them.`,
   en: {
    title: `Jacob marries Leah and Rachel`,
@@ -903,8 +903,8 @@ window.addStories([
   }
  },
  {
-  id: 57,
-  alt: `Jacob stands before his tents with many children of different ages around him. Rachel holds baby Joseph, and Leah holds the hand of little Dinah.`,
+  id: 57, img: "img/57.jpg", h: 900,
+  alt: `Jacob stands before his tents with ten sons in a row. Rachel holds baby Joseph, and Leah holds the hand of little Dinah.`,
   en: {
    title: `Jacob's twelve children`,
    text: [
@@ -931,7 +931,7 @@ window.addStories([
   }
  },
  {
-  id: 58,
+  id: 58, img: "img/58.jpg", h: 900,
   alt: `Jacob stands in a green field among many spotted and striped goats and dark sheep. They drink from a long water trough.`,
   en: {
    title: `Jacob's flocks grow`,
@@ -957,7 +957,7 @@ window.addStories([
   }
  },
  {
-  id: 59,
+  id: 59, img: "img/59.jpg", h: 900,
   alt: `Jacob and Laban eat together next to a tall heap of stones on a hill. Jacob's family, camels and tents are behind them.`,
   en: {
    title: `Jacob runs from Laban`,
@@ -985,8 +985,8 @@ window.addStories([
   }
  },
  {
-  id: 60,
-  alt: `At dawn by a river, Jacob holds on tightly to a mysterious man who shines with soft golden light.`,
+  id: 60, img: "img/60.jpg", h: 900,
+  alt: `At dawn by a river, Jacob holds on tightly to an angel with wings who shines with golden light.`,
   en: {
    title: `Jacob wrestles with God`,
    text: [
@@ -1013,7 +1013,7 @@ window.addStories([
   }
  },
  {
-  id: 61,
+  id: 61, img: "img/61.jpg", h: 900,
   alt: `Esau, with red hair and a beard, runs and hugs Jacob on an open road. The wives and children of Jacob watch and smile.`,
   en: {
    title: `Jacob and Esau make peace`,
@@ -1041,7 +1041,7 @@ window.addStories([
   }
  },
  {
-  id: 62,
+  id: 62, img: "img/62.jpg", h: 900,
   alt: `Jacob sits in front of his tent and holds his sad daughter Dinah close. Two of her brothers stand near, and a walled town is far away.`,
   en: {
    title: `Dinah and Shechem`,
@@ -1069,7 +1069,7 @@ window.addStories([
   }
  },
  {
-  id: 63,
+  id: 63, img: "img/63.jpg", h: 900,
   alt: `Jacob holds baby Benjamin near a road at sunset. A pillar of stone stands beside him, and his sons stand quietly behind.`,
   en: {
    title: `Back to Bethel; Benjamin is born`,
@@ -1095,7 +1095,7 @@ window.addStories([
   }
  },
  {
-  id: 64,
+  id: 64, img: "img/64.jpg", h: 900,
   alt: `Young Joseph smiles in a long colourful coat. Old Jacob looks at him with love, and the older brothers frown behind.`,
   en: {
    title: `Joseph's dreams and special coat`,
@@ -1123,7 +1123,7 @@ window.addStories([
   }
  },
  {
-  id: 65,
+  id: 65, img: "img/65.jpg", h: 900,
   alt: `Joseph, without his coat, looks back sadly as traders with camels lead him away along a desert road. His brothers stand by an empty well.`,
   en: {
    title: `Joseph is sold`,
@@ -1149,7 +1149,7 @@ window.addStories([
   }
  },
  {
-  id: 66,
+  id: 66, img: "img/66.jpg", h: 900,
   alt: `Joseph carries keys and scrolls through the courtyard of a rich Egyptian house. Workers smile at him.`,
   en: {
    title: `Joseph in Potiphar's house`,
@@ -1177,7 +1177,7 @@ window.addStories([
   }
  },
  {
-  id: 67,
+  id: 67, img: "img/67.jpg", h: 900,
   alt: `Tamar, a dignified woman, holds out a carved staff and a ring on a cord. Judah looks at them and lowers his head in shame.`,
   en: {
    title: `Judah and Tamar`,
@@ -1207,7 +1207,7 @@ window.addStories([
   }
  },
  {
-  id: 68,
+  id: 68, img: "img/68.jpg", h: 900,
   alt: `In a stone prison lit by one window, Joseph sits with two Egyptian men, a cupbearer and a baker, and explains with his hands.`,
   en: {
    title: `Joseph explains dreams in prison`,
@@ -1235,7 +1235,7 @@ window.addStories([
   }
  },
  {
-  id: 69,
+  id: 69, img: "img/69.jpg", h: 900,
   alt: `Jacob and Esau, both with grey beards, stand side by side with their heads bowed near a cave under old trees.`,
   en: {
    title: `Isaac dies`,
@@ -1259,7 +1259,7 @@ window.addStories([
   }
  },
  {
-  id: 70,
+  id: 70, img: "img/70.jpg", h: 900,
   alt: `Joseph stands before Pharaoh on his throne and explains. A dream cloud shows seven fat cows and seven thin cows by a river.`,
   en: {
    title: `Pharaoh's dreams`,
@@ -1285,7 +1285,7 @@ window.addStories([
   }
  },
  {
-  id: 71,
+  id: 71, img: "img/71.jpg", h: 900,
   alt: `Joseph, in white Egyptian clothes with a gold chain, stands in front of great storehouses. Workers fill them with golden grain.`,
   en: {
    title: `Joseph rules Egypt`,
@@ -1313,7 +1313,7 @@ window.addStories([
   }
  },
  {
-  id: 72,
+  id: 72, img: "img/72.jpg", h: 900,
   alt: `Esau, with a grey-red beard, stands on a rocky red mountain with his sons, their families and many flocks.`,
   en: {
    title: `Esau's family, the Edomites`,
@@ -1339,7 +1339,7 @@ window.addStories([
   }
  },
  {
-  id: 73,
+  id: 73, img: "img/73.jpg", h: 900,
   alt: `Ten brothers with empty sacks bow low before Joseph, who is dressed as an Egyptian ruler. Joseph looks at them in surprise.`,
   en: {
    title: `The brothers come for food`,
@@ -1367,7 +1367,7 @@ window.addStories([
   }
  },
  {
-  id: 74,
+  id: 74, img: "img/74.jpg", h: 900,
   alt: `Eleven brothers sit at a long table in Joseph's house. Young Benjamin has a very big pile of food and looks amazed.`,
   en: {
    title: `The second trip, with Benjamin`,
@@ -1393,7 +1393,7 @@ window.addStories([
   }
  },
  {
-  id: 75,
+  id: 75, img: "img/75.jpg", h: 900,
   alt: `An Egyptian servant lifts a shining silver cup out of Benjamin's sack on the road. The brothers look shocked and afraid.`,
   en: {
    title: `The silver cup`,
@@ -1419,7 +1419,7 @@ window.addStories([
   }
  },
  {
-  id: 76,
+  id: 76, img: "img/76.jpg", h: 900,
   alt: `Joseph hugs Benjamin with tears of joy. The other brothers stand around them, amazed and crying.`,
   en: {
    title: `"I am Joseph!"`,
@@ -1449,7 +1449,7 @@ window.addStories([
   }
  },
  {
-  id: 77,
+  id: 77, img: "img/77.jpg", h: 900,
   alt: `Old Jacob and Joseph hug beside a golden chariot. Wagons with children, women and sheep arrive behind them.`,
   en: {
    title: `Jacob moves to Egypt`,
@@ -1475,7 +1475,7 @@ window.addStories([
   }
  },
  {
-  id: 78,
+  id: 78, img: "img/78.jpg", h: 900,
   alt: `Joseph gives sacks of grain and seed to a line of farmers and families in front of a storehouse.`,
   en: {
    title: `Joseph and the long famine`,
@@ -1501,8 +1501,8 @@ window.addStories([
   }
  },
  {
-  id: 79,
-  alt: `Old Jacob sits on his bed and crosses his arms to put his hands on the heads of two boys. Joseph kneels beside them.`,
+  id: 79, img: "img/79.jpg", h: 900,
+  alt: `Old Jacob sits on his bed and puts his hands on the heads of two boys. Joseph stands beside them and looks surprised.`,
   en: {
    title: `Jacob blesses Ephraim and Manasseh`,
    text: [
@@ -1529,7 +1529,7 @@ window.addStories([
   }
  },
  {
-  id: 80,
+  id: 80, img: "img/80.jpg", h: 900,
   alt: `Old Jacob sits up in bed and lifts his hand to bless his twelve grown sons, who stand around him in lamplight.`,
   en: {
    title: `Jacob blesses his twelve sons`,
@@ -1557,7 +1557,7 @@ window.addStories([
   }
  },
  {
-  id: 81,
+  id: 81, img: "img/81.jpg", h: 900,
   alt: `Joseph kneels to lift up his brothers, who bow before him. He smiles with kind eyes and holds out his hand.`,
   en: {
    title: `"God meant it for good"`,
@@ -1583,7 +1583,7 @@ window.addStories([
   }
  },
  {
-  id: 82,
+  id: 82, img: "img/82.jpg", h: 900,
   alt: `Very old Joseph sits in a chair and smiles. Great-grandchildren sit on his knees, and his family stands around him at sunset by the river.`,
   en: {
    title: `Joseph dies`,
