@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kids' Bible Storybook</title>
-<meta name="claude:search" content="A children's Bible storybook for ages 3 to 6 that tells every Bible story in time order, in English, Swahili and Arabic. Children tap a picture on a winding story path and the story opens as a full-screen picture book with turning pages. Grown-ups scroll a winding timeline that plots all 478 stories year by year, with search and eight family trees. Bright cartoon pictures and large, simple text. Also a multilingual Bible story reader, Biblia ya watoto.">
+<meta name="claude:search" content="A children's Bible storybook for ages 3 to 6 that tells every Bible story in time order, in English, Swahili and Arabic. Children tap a picture on a winding story path and the story opens as a full-screen paperback where the words glide beside a moving picture. Grown-ups scroll a winding timeline that plots all 478 stories year by year, with search and eight family trees. Bright cartoon pictures and large, simple text. Also a multilingual Bible story reader, Biblia ya watoto.">
 <meta name="description" content="Every Bible story in time order for ages 3 to 6, in English, Swahili and Arabic, with one picture for each story.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@600;700;800&family=Baloo+Bhaijaan+2:wght@600;700;800&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
 <link rel="stylesheet" href="css/reader.css">
@@ -30,14 +30,14 @@
   <div id="path"></div>
 </main>
 
-<!-- One story: a full-screen book. The picture runs across the fold, the words are on the page beside it. -->
+<!-- One story: an open paperback that fills the screen. The picture is on one page, the words glide on the other. -->
 <main id="v-read" hidden>
   <article class="book" id="book"></article>
   <a class="round home" id="to-home" href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M6 10v9.5h4.5V14h3v5.5H18V10"/></svg></a>
   <button type="button" class="round full" id="full" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></button>
-  <button type="button" class="round back" id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5m6-7-7 7 7 7"/></svg></button>
+  <button type="button" class="round back" id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5m-7 6 7-7 7 7"/></svg></button>
   <button type="button" class="listen" id="listen" hidden></button>
-  <button type="button" class="round next" id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-7 7 7-7 7"/></svg></button>
+  <button type="button" class="round next" id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15m-7-6 7 7 7-7"/></svg></button>
 </main>
 
 <!-- For grown-ups: the scrolling timeline, the family trees and notes on the book -->
@@ -83,8 +83,8 @@
   <section>
     <h2>Reading with a child</h2>
     <ul class="notes">
-      <li>Tap a picture to open a story. The big arrows turn the page, and so does a swipe.</li>
-      <li>"Read to me" reads the story aloud, turns the pages, and stops at the question so the child can answer. It shows only where there is a recording, or where your device has a natural-sounding voice for the language.</li>
+      <li>Tap a picture to open a story. The red arrow brings the next words, and so does a scroll or a swipe up.</li>
+      <li>"Read to me" reads the story aloud, moves the words along, and stops at the question so the child can answer. It shows only where there is a recording, or where your device has a natural-sounding voice for the language.</li>
       <li>A story gets a star when the child reaches the end. Stars are kept on this device only.</li>
       <li>Stories marked "With a grown-up" have hard parts, such as a death. They tell the full events and lead to the lesson. Read those together.</li>
     </ul>
