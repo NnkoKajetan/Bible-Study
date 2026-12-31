@@ -276,7 +276,7 @@ window.addStories([
  },
  {
   id: 90,
-  alt: `At night a family stands around a table and eats roast lamb and flat bread, dressed for a journey. Red marks are on the wooden door frame, and moonlight shines in.`,
+  alt: `At night a family stands around a table with roast lamb and flat bread, dressed for a journey. Red marks are on the wooden door frame, and a full moon shines outside.`,
   en: {
    title: `The first Passover`,
    text: [
@@ -433,7 +433,7 @@ window.addStories([
  },
  {
   id: 94,
-  alt: `Moses throws a piece of wood into a pool in the desert. Thirsty children and parents watch, and one child drinks from cupped hands and smiles.`,
+  alt: `Moses stands beside a small pool in the desert, and a piece of wood floats on the water. A happy child drinks from cupped hands, and thirsty parents watch.`,
   en: {
    title: `Bitter water made sweet`,
    text: [
@@ -672,7 +672,7 @@ window.addStories([
   }
  },
  {
-  id: 100,
+  id: 100, img: "img/100.jpg", h: 900,
   alt: `Moses stands on a rock at the foot of the mountain and holds two stone tablets. Families with children listen to him.`,
   en: {
    title: `The Ten Commandments`,
@@ -709,7 +709,7 @@ window.addStories([
   }
  },
  {
-  id: 101,
+  id: 101, img: "img/101.jpg", h: 900,
   alt: `Moses climbs a rocky mountain toward a bright, glowing cloud at the top. Young Joshua waits on the path below.`,
   en: {
    title: `Moses goes up the mountain`,
@@ -746,7 +746,7 @@ window.addStories([
   }
  },
  {
-  id: 102,
+  id: 102, img: "img/102.jpg", h: 900,
   alt: `Moses kneels on the mountain in golden light. Above him in the cloud appear a tent, a golden lampstand, a golden table and a golden chest.`,
   en: {
    title: `Plans for God's tent`,
@@ -786,7 +786,7 @@ window.addStories([
   }
  },
  {
-  id: 103,
+  id: 103, img: "img/103.jpg", h: 900,
   alt: `People dance around a golden calf on a stone base. Moses comes down the mountain with two stone tablets in his arms and looks shocked.`,
   en: {
    title: `The golden calf`,
@@ -826,7 +826,7 @@ window.addStories([
   }
  },
  {
-  id: 104,
+  id: 104, img: "img/104.jpg", h: 900,
   alt: `Moses stands in a gap in a rock and covers his eyes as bright golden light passes by. Two new stone tablets rest beside him.`,
   en: {
    title: `Moses sees God's glory`,
@@ -866,7 +866,7 @@ window.addStories([
   }
  },
  {
-  id: 105,
+  id: 105, img: "img/105.jpg", h: 900,
   alt: `Men and women build a large tent in the desert. A woman sews a blue and red curtain, and a man works on a golden lampstand. Others bring gifts.`,
   en: {
    title: `Building the tabernacle`,
@@ -906,8 +906,8 @@ window.addStories([
   }
  },
  {
-  id: 106,
-  alt: `Aaron wears a white robe, a blue coat and a gold breastplate with twelve coloured stones. Moses pours oil on his head before the holy tent. Aaron's sons stand near.`,
+  id: 106, img: "img/106.jpg", h: 900,
+  alt: `Moses pours oil on the head of Aaron, who kneels in a blue robe, a white turban and a gold breastplate with twelve coloured stones. Two of Aaron's sons stand near the holy tent.`,
   en: {
    title: `Priests and offerings`,
    text: [
@@ -943,7 +943,7 @@ window.addStories([
   }
  },
  {
-  id: 107,
+  id: 107, img: "img/107.jpg", h: 900,
   alt: `Aaron stands quietly with his head bowed before the holy tent, and Moses puts a hand on his shoulder. Two empty bronze fire pans lie on the ground.`,
   en: {
    title: `Nadab and Abihu`,
@@ -983,8 +983,8 @@ window.addStories([
   }
  },
  {
-  id: 108,
-  alt: `Aaron, in a simple white robe, stands before the holy tent. A man leads a goat away into the wide desert, and the people watch.`,
+  id: 108, img: "img/108.jpg", h: 900,
+  alt: `Aaron, in simple white clothes, gently lays his hands on a white goat. A boy holds a second goat, ready to lead it into the desert.`,
   en: {
    title: `The Day of Atonement`,
    text: [
@@ -1023,8 +1023,8 @@ window.addStories([
   }
  },
  {
-  id: 109,
-  alt: `Many tents stand in neat groups with colourful flags around the holy tent in the desert. Moses and Aaron write on a scroll.`,
+  id: 109, img: "img/109.jpg", h: 900,
+  alt: `Seen from above, many tents stand in neat rows on all four sides of the holy tent in the desert. A bright cloud is over the holy tent.`,
   en: {
    title: `Counting the twelve tribes`,
    text: [
@@ -1060,8 +1060,8 @@ window.addStories([
   }
  },
  {
-  id: 110,
-  alt: `Aaron, in his priest's clothes, lifts both hands over a crowd of families. Soft golden light shines on their faces.`,
+  id: 110, img: "img/110.jpg", h: 900,
+  alt: `Aaron, in his priest's clothes, lifts both hands and blesses families with children. Golden light shines from the sky.`,
   en: {
    title: `The priestly blessing`,
    text: [
@@ -1100,8 +1100,8 @@ window.addStories([
   }
  },
  {
-  id: 111,
-  alt: `Two priests blow long silver trumpets. Behind them people take down their tents, and men carry the covered golden ark on poles. A white cloud rises.`,
+  id: 111, img: "img/111.jpg", h: 900,
+  alt: `Two priests blow long silver trumpets. Men carry a covered golden ark on poles, and families pack their tents and start to walk. A bright cloud goes ahead.`,
   en: {
    title: `Leaving Mount Sinai`,
    text: [
@@ -1140,8 +1140,8 @@ window.addStories([
   }
  },
  {
-  id: 112,
-  alt: `A huge number of small brown birds flies in from the sea over the tents. People run to catch them, and Moses stands and watches with a worried face.`,
+  id: 112, img: "img/112.jpg", h: 900,
+  alt: `Many small brown birds lie in heaps and fly around the tents. People gather them in baskets, and Moses watches with a worried face.`,
   en: {
    title: `Complaining and the quail`,
    text: [
@@ -1180,8 +1180,8 @@ window.addStories([
   }
  },
  {
-  id: 113,
-  alt: `Moses kneels and prays with his hands lifted. Beside him Aaron kneels and looks sorry, and Miriam, with pale white skin, covers her face with her hands.`,
+  id: 113, img: "img/113.jpg", h: 900,
+  alt: `Moses kneels and prays with his hands lifted. Miriam, in a red dress, sits and covers her face with her hands. Aaron stands near and looks sad.`,
   en: {
    title: `Miriam and Aaron complain`,
    text: [
@@ -1220,8 +1220,8 @@ window.addStories([
   }
  },
  {
-  id: 114,
-  alt: `Two men carry a huge bunch of purple grapes on a pole between them. Other men carry pomegranates and figs. Green hills lie behind them.`,
+  id: 114, img: "img/114.jpg", h: 900,
+  alt: `Joshua, in a green tunic, and Caleb, in an orange tunic, carry one giant bunch of purple grapes on a pole between them. Green hills and a city with walls lie behind.`,
   en: {
    title: `Twelve spies`,
    text: [
@@ -1260,8 +1260,8 @@ window.addStories([
   }
  },
  {
-  id: 115,
-  alt: `Joshua and Caleb speak to a crowd and point to the green hills far away. The people cry and turn away.`,
+  id: 115, img: "img/115.jpg", h: 900,
+  alt: `A long line of families with children, sheep and donkeys walks through a wide, dry desert. Moses walks with his staff, and a tall bright cloud goes ahead.`,
   en: {
    title: `Forty years in the desert`,
    text: [
@@ -1300,8 +1300,8 @@ window.addStories([
   }
  },
  {
-  id: 116,
-  alt: `Moses stands calmly with his staff before a group of angry men who hold smoking fire pans. Korah, in a fine robe, points at him. Dark clouds fill the sky.`,
+  id: 116, img: "img/116.jpg", h: 900,
+  alt: `Aaron, in his priest's clothes, stands in the middle of the people and holds a bronze pan with rising smoke. Families kneel around him and pray.`,
   en: {
    title: `Korah's rebellion`,
    text: [
@@ -1340,8 +1340,8 @@ window.addStories([
   }
  },
  {
-  id: 117,
-  alt: `Twelve wooden staffs stand in a row in the holy tent. One staff is covered with green leaves, white flowers and almonds. Moses looks at it with joy.`,
+  id: 117, img: "img/117.jpg", h: 900,
+  alt: `Moses holds up a wooden staff that is covered with green leaves, white flowers and almonds. Aaron and the people look amazed. Plain dry staffs lie on a table.`,
   en: {
    title: `Aaron's staff blossoms`,
    text: [
@@ -1380,7 +1380,7 @@ window.addStories([
   }
  },
  {
-  id: 118,
+  id: 118, img: "img/118.jpg", h: 900,
   alt: `Old Moses, with a white beard, lifts his staff in anger before a rock. Water pours out, and thirsty people reach for it. Aaron stands beside him.`,
   en: {
    title: `Moses strikes the rock`,
@@ -1420,8 +1420,8 @@ window.addStories([
   }
  },
  {
-  id: 119,
-  alt: `On top of a mountain, Moses puts the priest's coat and gold breastplate on Eleazar. Old Aaron, in a simple white robe, sits and smiles at his son.`,
+  id: 119, img: "img/119.jpg", h: 900,
+  alt: `On top of a mountain at sunset, old Moses puts the priest's blue robe and gold breastplate on Eleazar. Old Aaron, in a plain white robe, sits on a stone and watches.`,
   en: {
    title: `Aaron dies`,
    text: [
@@ -1460,8 +1460,8 @@ window.addStories([
   }
  },
  {
-  id: 120,
-  alt: `Moses points to a shining bronze snake on a tall wooden pole. People look up at it with hope, and a mother holds her child.`,
+  id: 120, img: "img/120.jpg", h: 900,
+  alt: `Old Moses points to a shining bronze snake on a tall wooden pole. People who sit on the ground look up at it with hope.`,
   en: {
    title: `The bronze snake`,
    text: [
@@ -1500,8 +1500,8 @@ window.addStories([
   }
  },
  {
-  id: 121,
-  alt: `The people of Israel stand on green hills and look at a stone city in the valley. Moses points ahead with his staff, and Joshua stands beside him.`,
+  id: 121, img: "img/121.jpg", h: 900,
+  alt: `Og, a very tall king with a crown, a spear and a shield, stands before a stone city. In front of him old Moses and Joshua stand calmly with their people.`,
   en: {
    title: `Victories over Sihon and Og`,
    text: [
@@ -1540,8 +1540,8 @@ window.addStories([
   }
  },
  {
-  id: 122,
-  alt: `A brown donkey lies down on a narrow path between two stone walls and turns its head to speak. Balaam sits on it, surprised. An angel with a sword stands in front.`,
+  id: 122, img: "img/122.jpg", h: 900,
+  alt: `A grey donkey lies down on a narrow path between two stone walls and turns its head to speak. Balaam, in a purple robe, sits on it, surprised. A shining angel with a sword stands in front.`,
   en: {
    title: `Balaam's talking donkey`,
    text: [
@@ -1580,8 +1580,8 @@ window.addStories([
   }
  },
  {
-  id: 123,
-  alt: `Balaam stands on a high hill with his arms open and looks at the many tents of Israel below. King Balak, in a purple robe, stamps his foot. A bright star shines above.`,
+  id: 123, img: "img/123.jpg", h: 900,
+  alt: `Balaam, in a purple robe, stands on a high hill with his hands lifted. King Balak, in a dark red robe and a crown, frowns beside him. Many tents lie below, and one bright star shines.`,
   en: {
    title: `Balaam blesses Israel`,
    text: [
@@ -1620,8 +1620,8 @@ window.addStories([
   }
  },
  {
-  id: 124,
-  alt: `Five sisters in colourful dresses stand together before old Moses and Eleazar the priest at the holy tent. The oldest sister speaks.`,
+  id: 124, img: "img/124.jpg", h: 900,
+  alt: `Five sisters in different coloured dresses stand bravely side by side before old Moses and Eleazar the priest at the holy tent.`,
   en: {
    title: `Zelophehad's brave daughters`,
    text: [
@@ -1660,7 +1660,7 @@ window.addStories([
   }
  },
  {
-  id: 125,
+  id: 125, img: "img/125.jpg", h: 900,
   alt: `Old Moses puts both hands on the head of Joshua, who kneels before him. Eleazar the priest and many people watch.`,
   en: {
    title: `Joshua is chosen`,
@@ -1700,7 +1700,7 @@ window.addStories([
   }
  },
  {
-  id: 126,
+  id: 126, img: "img/126.jpg", h: 900,
   alt: `Old Moses stands on a rock and speaks to many families with children on a green plain. A river and hills lie behind them.`,
   en: {
    title: `Moses' last words: "Love the Lord"`,
@@ -1740,7 +1740,7 @@ window.addStories([
   }
  },
  {
-  id: 127,
+  id: 127, img: "img/127.jpg", h: 900,
   alt: `Old Moses stands on top of a mountain with his staff and looks out over a wide green land with a river. Golden light shines from the sky.`,
   en: {
    title: `Moses dies on Mount Nebo`,
