@@ -674,7 +674,8 @@ window.addStories([
   id: 23, img: "img/23.jpg", h: 900,
   pics: [
    { img: "img/23a.jpg", h: 900, from: 0, alt: `Shem, an old man with a white beard, sits in front of a tent and holds his baby grandson.` },
-   { img: "img/23.jpg", h: 900, from: 2, alt: `A grandfather, a father and the boy Abram sit at an evening fire near the walls of the city of Ur, under the stars.` }
+   { img: "img/23.jpg", h: 900, from: 2, alt: `A grandfather, a father and the boy Abram sit at an evening fire near the walls of the city of Ur, under the stars.` },
+   { img: "img/23b.jpg", h: 900, from: 3, alt: `Young Abram stands alone on a flat roof at night and looks up at the stars, and the city of Ur is behind him.` }
   ],
   alt: `A grandfather, a father and the boy Abram sit at an evening fire near the walls of the city of Ur, under the stars.`,
   en: {

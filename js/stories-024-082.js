@@ -2,6 +2,11 @@
 window.addStories([
  {
   id: 24, img: "img/24.jpg", h: 900,
+  pics: [
+   { img: "img/24a.jpg", h: 900, from: 0, alt: `Old Terah sits at a table with his three grown sons in a house in the city of Ur, and they eat together.` },
+   { img: "img/24b.jpg", h: 900, from: 2, alt: `Abram and Sarai smile at each other at their wedding, with flowers and lamps around them.` },
+   { img: "img/24.jpg", h: 900, from: 3, alt: `Old Terah, Abram, Sarai and young Lot walk with donkeys and sheep on a dusty road away from the walls of the city of Ur.` }
+  ],
   alt: `Old Terah, Abram, Sarai and young Lot walk with donkeys and sheep on a dusty road away from the walls of the city of Ur.`,
   en: {
    title: `Terah's family leaves Ur`,
@@ -39,6 +44,11 @@ window.addStories([
  },
  {
   id: 25, img: "img/25.jpg", h: 900,
+  pics: [
+   { img: "img/25a.jpg", h: 900, from: 0, alt: `Abram, in a dark-red striped cloak, stands in front of his house and looks up at warm golden light.` },
+   { img: "img/25.jpg", h: 900, from: 2, alt: `Abram and Sarai set out over the hills with camels, sheep and tents. A warm golden light shines on the road ahead.` },
+   { img: "img/25b.jpg", h: 900, from: 3, alt: `Abram, in a dark-red striped cloak, kneels at a new stone altar under a big tree in a green land.` }
+  ],
   alt: `Abram and Sarai set out over the hills with camels, sheep and tents. A warm golden light shines on the road ahead.`,
   en: {
    title: `God calls Abram`,
@@ -76,6 +86,11 @@ window.addStories([
  },
  {
   id: 26, img: "img/26.jpg", h: 900,
+  pics: [
+   { img: "img/26a.jpg", h: 900, from: 0, alt: `Abram and Sarai walk with a donkey through dry empty fields and look hungry and tired.` },
+   { img: "img/26b.jpg", h: 900, from: 2, alt: `Beautiful Sarai sits sadly in a rich room of an Egyptian palace, and servants bring her fruit and flowers.` },
+   { img: "img/26.jpg", h: 900, from: 3, alt: `Abram and Sarai stand before Pharaoh in a bright Egyptian palace with painted pillars. Abram looks down, ashamed.` }
+  ],
   alt: `Abram and Sarai stand before Pharaoh in a bright Egyptian palace with painted pillars. Abram looks down, ashamed.`,
   en: {
    title: `Abram in Egypt`,
@@ -116,6 +131,11 @@ window.addStories([
  },
  {
   id: 27, img: "img/27.jpg", h: 900,
+  pics: [
+   { img: "img/27a.jpg", h: 900, from: 0, alt: `Two groups of shepherds shout at each other near a small well, and many sheep crowd around.` },
+   { img: "img/27.jpg", h: 900, from: 1, alt: `Abram and Lot stand on a high hill. Lot points to a green valley with a river. Shepherds and many sheep are behind them.` },
+   { img: "img/27b.jpg", h: 900, from: 3, alt: `Abram, in a dark-red striped cloak, stands alone on a hill with his arms wide open and looks at the great land all around him.` }
+  ],
   alt: `Abram and Lot stand on a high hill. Lot points to a green valley with a river. Shepherds and many sheep are behind them.`,
   en: {
    title: `Abram and Lot go separate ways`,
@@ -153,6 +173,11 @@ window.addStories([
  },
  {
   id: 28, img: "img/28.jpg", h: 900,
+  pics: [
+   { img: "img/28a.jpg", h: 900, from: 0, alt: `A tired man runs to Abram in front of the tents and tells him bad news, and Abram listens with a serious face.` },
+   { img: "img/28b.jpg", h: 900, from: 2, alt: `Abram and many men with torches and shields hurry quietly down a hill at night toward sleeping tents.` },
+   { img: "img/28.jpg", h: 900, from: 3, alt: `At night, Abram and his men lead Lot, his family and their sheep home along a hill path by torchlight. Everyone looks glad.` }
+  ],
   alt: `At night, Abram and his men lead Lot, his family and their sheep home along a hill path by torchlight. Everyone looks glad.`,
   en: {
    title: `Abram rescues Lot`,
@@ -190,6 +215,11 @@ window.addStories([
  },
  {
   id: 29, img: "img/29.jpg", h: 900,
+  pics: [
+   { img: "img/29.jpg", h: 900, from: 0, alt: `Melchizedek, a king with a kind face and a white robe, holds out bread and a cup to Abram in a green valley.` },
+   { img: "img/29a.jpg", h: 900, from: 2, alt: `Abram, in a dark-red striped cloak, gives baskets of grain, jars and gold cups to a king in a white robe.` },
+   { img: "img/29b.jpg", h: 900, from: 3, alt: `A rich king points at a pile of treasure, and Abram holds up his open hand and shakes his head with a smile.` }
+  ],
   alt: `Melchizedek, a king with a kind face and a white robe, holds out bread and a cup to Abram in a green valley.`,
   en: {
    title: `Melchizedek blesses Abram`,
@@ -227,6 +257,11 @@ window.addStories([
  },
  {
   id: 30, img: "img/30.jpg", h: 900,
+  pics: [
+   { img: "img/30a.jpg", h: 900, from: 0, alt: `Abram sits inside his tent at night by a small lamp and looks up at golden light.` },
+   { img: "img/30.jpg", h: 900, from: 3, alt: `Abram stands outside his tent at night and looks up in wonder at a sky full of bright stars.` },
+   { img: "img/30b.jpg", h: 900, from: 4, alt: `At night a smoking clay pot and a flaming torch float in the air between stones, and Abram looks at them in wonder.` }
+  ],
   alt: `Abram stands outside his tent at night and looks up in wonder at a sky full of bright stars.`,
   en: {
    title: `Count the stars`,
@@ -267,6 +302,11 @@ window.addStories([
  },
  {
   id: 31, img: "img/31.jpg", h: 900,
+  pics: [
+   { img: "img/31a.jpg", h: 900, from: 0, alt: `Sarai looks sad and talks to Abram in their tent, and young Hagar stands behind them with a water jar.` },
+   { img: "img/31.jpg", h: 900, from: 2, alt: `Hagar sits by a spring in the desert and looks up. An angel in soft golden light speaks to her.` },
+   { img: "img/31b.jpg", h: 900, from: 3, alt: `Hagar sits in front of a tent and smiles at her new baby boy Ishmael in her arms.` }
+  ],
   alt: `Hagar sits by a spring in the desert and looks up. An angel in soft golden light speaks to her.`,
   en: {
    title: `Hagar and baby Ishmael`,
@@ -304,6 +344,11 @@ window.addStories([
  },
  {
   id: 32, img: "img/32.jpg", h: 900,
+  pics: [
+   { img: "img/32.jpg", h: 900, from: 0, alt: `Abraham kneels with his face near the ground in warm golden light. Sarah smiles at the door of the tent.` },
+   { img: "img/32a.jpg", h: 900, from: 2, alt: `Old Abraham, with a white beard, laughs with his hand on his chest, and stars shine above his tent.` },
+   { img: "img/32b.jpg", h: 900, from: 3, alt: `Old Abraham holds the hands of old Sarah and tells her good news, and they both smile.` }
+  ],
   alt: `Abraham kneels with his face near the ground in warm golden light. Sarah smiles at the door of the tent.`,
   en: {
    title: `New names: Abraham and Sarah`,
@@ -344,6 +389,11 @@ window.addStories([
  },
  {
   id: 33, img: "img/33.jpg", h: 900,
+  pics: [
+   { img: "img/33a.jpg", h: 900, from: 0, alt: `Old Abraham runs from his tent in the hot sun with open arms to meet three visitors in white robes.` },
+   { img: "img/33.jpg", h: 900, from: 1, alt: `Abraham serves bread and milk to three visitors under a big tree. Sarah laughs quietly behind the tent door.` },
+   { img: "img/33b.jpg", h: 900, from: 3, alt: `Old Sarah stands behind a tent curtain, covers her mouth with her hand and laughs quietly.` }
+  ],
   alt: `Abraham serves bread and milk to three visitors under a big tree. Sarah laughs quietly behind the tent door.`,
   en: {
    title: `Three visitors`,
@@ -384,6 +434,11 @@ window.addStories([
  },
  {
   id: 34, img: "img/34.jpg", h: 900,
+  pics: [
+   { img: "img/34a.jpg", h: 900, from: 0, alt: `Old Abraham walks on a hill road with a visitor in a white robe in golden light, and they look at a city far away.` },
+   { img: "img/34.jpg", h: 900, from: 2, alt: `Abraham stands on a hill at evening with his hands lifted in prayer. A city lies far below in the valley.` },
+   { img: "img/34b.jpg", h: 900, from: 3, alt: `Old Abraham kneels on a hill at sunset and holds up his ten fingers, and golden light shines on him.` }
+  ],
   alt: `Abraham stands on a hill at evening with his hands lifted in prayer. A city lies far below in the valley.`,
   en: {
    title: `Abraham prays for Sodom`,
@@ -421,6 +476,11 @@ window.addStories([
  },
  {
   id: 35, img: "img/35.jpg", h: 900,
+  pics: [
+   { img: "img/35a.jpg", h: 900, from: 0, alt: `Lot opens the door of his house in the evening and welcomes two visitors in white robes.` },
+   { img: "img/35b.jpg", h: 900, from: 3, alt: `Two angels in white robes hold the hands of Lot, his wife and his two daughters and lead them out of the city gate at dawn.` },
+   { img: "img/35.jpg", h: 900, from: 4, alt: `Lot and his two daughters hurry up a path toward a small town at sunrise. Far behind them, smoke rises from the valley.` }
+  ],
   alt: `Lot and his two daughters hurry up a path toward a small town at sunrise. Far behind them, smoke rises from the valley.`,
   en: {
    title: `Sodom burns; Lot's wife looks back`,
@@ -467,6 +527,11 @@ window.addStories([
  },
  {
   id: 36, img: "img/36.jpg", h: 900,
+  pics: [
+   { img: "img/36a.jpg", h: 900, from: 0, alt: `King Abimelech sits up in his bed at night, surprised, and golden light shines into his room.` },
+   { img: "img/36.jpg", h: 900, from: 3, alt: `King Abimelech gives sheep and cattle to Abraham and Sarah in front of his palace. All three look at peace.` },
+   { img: "img/36b.jpg", h: 900, from: 4, alt: `Old Abraham lifts his hands and prays, and King Abimelech and his family kneel around him.` }
+  ],
   alt: `King Abimelech gives sheep and cattle to Abraham and Sarah in front of his palace. All three look at peace.`,
   en: {
    title: `Abraham and King Abimelech`,
@@ -507,6 +572,11 @@ window.addStories([
  },
  {
   id: 37, img: "img/37.jpg", h: 900,
+  pics: [
+   { img: "img/37.jpg", h: 900, from: 0, alt: `Lot sits alone and sad at the mouth of a cave in the mountains. His two daughters stand outside and look over the empty valley.` },
+   { img: "img/37a.jpg", h: 900, from: 3, alt: `Two young mothers sit in front of a cave and each holds a baby boy in a blanket.` },
+   { img: "img/37b.jpg", h: 900, from: 4, alt: `Ruth, a kind young woman in a blue scarf, picks up grain in a golden field and smiles.` }
+  ],
   alt: `Lot sits alone and sad at the mouth of a cave in the mountains. His two daughters stand outside and look over the empty valley.`,
   en: {
    title: `Lot's daughters`,
@@ -547,6 +617,11 @@ window.addStories([
  },
  {
   id: 38, img: "img/38.jpg", h: 900,
+  pics: [
+   { img: "img/38.jpg", h: 900, from: 0, alt: `Old Abraham and Sarah laugh with joy. Sarah holds baby Isaac in a soft blanket at the door of the tent.` },
+   { img: "img/38a.jpg", h: 900, from: 2, alt: `Old Sarah laughs and shows her baby Isaac to happy women from the other tents.` },
+   { img: "img/38b.jpg", h: 900, from: 3, alt: `Old Abraham lifts baby Isaac up under a sky full of stars and smiles.` }
+  ],
   alt: `Old Abraham and Sarah laugh with joy. Sarah holds baby Isaac in a soft blanket at the door of the tent.`,
   en: {
    title: `Isaac is born`,
@@ -584,6 +659,11 @@ window.addStories([
  },
  {
   id: 39, img: "img/39.jpg", h: 900,
+  pics: [
+   { img: "img/39a.jpg", h: 900, from: 0, alt: `Old Abraham gives Hagar bread and a water skin early in the morning, and her son Ishmael stands next to her.` },
+   { img: "img/39b.jpg", h: 900, from: 2, alt: `Hagar sits far away on the hot desert sand and cries, and her son Ishmael rests in the shade of a small bush.` },
+   { img: "img/39.jpg", h: 900, from: 3, alt: `Hagar gives water from a well to her son Ishmael in the desert. An angel's golden light shines above them.` }
+  ],
   alt: `Hagar gives water from a well to her son Ishmael in the desert. An angel's golden light shines above them.`,
   en: {
    title: `Hagar and Ishmael in the desert`,
@@ -624,6 +704,11 @@ window.addStories([
  },
  {
   id: 40, img: "img/40.jpg", h: 900,
+  pics: [
+   { img: "img/40a.jpg", h: 900, from: 0, alt: `Servants of a king stand around a stone well and send Abraham's shepherds and thirsty sheep away.` },
+   { img: "img/40.jpg", h: 900, from: 2, alt: `Abraham and King Abimelech shake hands next to a stone well. Seven white lambs stand in a row on the grass.` },
+   { img: "img/40b.jpg", h: 900, from: 3, alt: `Old Abraham plants a small green tree next to a well and smiles.` }
+  ],
   alt: `Abraham and King Abimelech shake hands next to a stone well. Seven white lambs stand in a row on the grass.`,
   en: {
    title: `The well at Beersheba`,
@@ -661,6 +746,10 @@ window.addStories([
  },
  {
   id: 41, img: "img/41.jpg", h: 900,
+  pics: [
+   { img: "img/41a.jpg", h: 900, from: 0, alt: `Old Abraham walks up a mountain path with his son Isaac, who carries wood on his back.` },
+   { img: "img/41.jpg", h: 900, from: 5, alt: `Abraham hugs his son Isaac next to a stone altar on a mountain. A ram stands by a bush, and golden light shines from above.` }
+  ],
   alt: `Abraham hugs his son Isaac next to a stone altar on a mountain. A ram stands by a bush, and golden light shines from above.`,
   en: {
    title: `Abraham and Isaac on the mountain`,
