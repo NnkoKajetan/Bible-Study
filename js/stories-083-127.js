@@ -402,7 +402,8 @@ window.addStories([
  {
   id: 92, img: "img/92.jpg", h: 900,
   pics: [
-   { img: "img/92.jpg", h: 900, from: 0, alt: `Moses holds up his staff. The sea stands like two tall blue walls, with fish inside, and many families walk between them on dry ground.` },
+   { img: "img/92a.jpg", h: 900, from: 0, alt: `Many Egyptian chariots and horses race away over the desert toward the sea, and dust flies behind them.` },
+   { img: "img/92.jpg", h: 900, from: 3, alt: `Moses holds up his staff. The sea stands like two tall blue walls, with fish inside, and many families walk between them on dry ground.` },
    { img: "img/92b.jpg", h: 900, from: 4, alt: `Moses stands on the shore with his hand lifted, and the sea closes with big waves. The people behind him are safe.` }
   ],
   alt: `Moses holds up his staff. The sea stands like two tall blue walls, with fish inside, and many families walk between them on dry ground.`,
@@ -578,7 +579,8 @@ window.addStories([
  {
   id: 96, img: "img/96.jpg", h: 900,
   pics: [
-   { img: "img/96b.jpg", h: 900, from: 0, alt: `Moses kneels alone among the rocks and prays with his hands lifted.` },
+   { img: "img/96a.jpg", h: 900, from: 0, alt: `A thirsty family with empty jars stands in front of Moses in a dry, rocky valley.` },
+   { img: "img/96b.jpg", h: 900, from: 2, alt: `Moses kneels alone among the rocks and prays with his hands lifted.` },
    { img: "img/96.jpg", h: 900, from: 3, alt: `Moses hits a tall rock with his staff, and clear water rushes out. Children, parents and sheep run to drink.` }
   ],
   alt: `Moses hits a tall rock with his staff, and clear water rushes out. Children, parents and sheep run to drink.`,

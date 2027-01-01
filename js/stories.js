@@ -3,6 +3,11 @@
 window.STORIES = [
  {
   id: 1, img: "img/01.jpg", h: 892,
+  pics: [
+   { img: "img/01a.jpg", h: 900, from: 0, alt: `Bright golden light shines into a dark sky over deep dark water, with no people and no animals.` },
+   { img: "img/01.jpg", h: 892, from: 1, alt: `Lions, elephants, giraffes, birds, fish and a line of ants by a blue lake, under the sun and the moon.` },
+   { img: "img/01b.jpg", h: 900, from: 2, alt: `The first man and the first woman smile in wonder in a garden with birds and deer near them, in clothes of green leaves.` }
+  ],
   alt: "Lions, elephants, giraffes, birds, fish and a line of ants by a blue lake, under the sun and the moon.",
   en: {
    title: "God makes the world in six days",
@@ -37,6 +42,11 @@ window.STORIES = [
  },
  {
   id: 2, img: "img/02.jpg", h: 892,
+  pics: [
+   { img: "img/02a.jpg", h: 900, from: 0, alt: `A wide new world seen from a hill, with green trees, a blue sea, a clear sky and many calm animals.` },
+   { img: "img/02.jpg", h: 892, from: 1, alt: `A boy and a girl sit on the grass at sunset. A lion and a lamb sleep next to them.` },
+   { img: "img/02b.jpg", h: 900, from: 2, alt: `Deer, rabbits, birds and an elephant rest by a quiet river in warm evening light, with no people.` }
+  ],
   alt: "A boy and a girl sit on the grass at sunset. A lion and a lamb sleep next to them.",
   en: {
    title: "God rests on the seventh day",
@@ -71,6 +81,11 @@ window.STORIES = [
  },
  {
   id: 3, img: "img/03.jpg", h: 892,
+  pics: [
+   { img: "img/03a.jpg", h: 900, from: 0, alt: `A young man with dark curly hair wakes up among tall green plants and takes his first breath in golden light.` },
+   { img: "img/03.jpg", h: 892, from: 1, alt: `Adam pours water from a clay jug onto flowers next to a river, under trees full of fruit.` },
+   { img: "img/03b.jpg", h: 900, from: 2, alt: `A big beautiful tree with shining fruit stands alone in the middle of a garden, and Adam, in clothes of green leaves, looks at it.` }
+  ],
   alt: "Adam pours water from a clay jug onto flowers next to a river, under trees full of fruit.",
   en: {
    title: "Adam in the Garden of Eden",
@@ -105,6 +120,11 @@ window.STORIES = [
  },
  {
   id: 4, img: "img/04.jpg", h: 897,
+  pics: [
+   { img: "img/04a.jpg", h: 900, from: 0, alt: `Adam, in clothes of green leaves, sits on the grass and points happily at a line of animals, and a lion, a giraffe, a zebra and birds come to him.` },
+   { img: "img/04b.jpg", h: 900, from: 2, alt: `Adam sleeps deeply on soft grass among flowers, and warm golden light shines over him.` },
+   { img: "img/04.jpg", h: 897, from: 3, alt: `Adam and Eve hold hands and smile. A lion, a rabbit, an elephant and a giraffe stand around them.` }
+  ],
   alt: "Adam and Eve hold hands and smile. A lion, a rabbit, an elephant and a giraffe stand around them.",
   en: {
    title: "God makes Eve",
@@ -142,6 +162,11 @@ window.STORIES = [
  },
  {
   id: 5, img: "img/05.jpg", h: 897,
+  pics: [
+   { img: "img/05a.jpg", h: 900, from: 0, alt: `A green snake on a branch talks to Eve, who listens with a worried face.` },
+   { img: "img/05.jpg", h: 897, from: 3, alt: `Adam and Eve stand under a fruit tree. Eve holds a red fruit. A green snake looks down from a branch.` },
+   { img: "img/05b.jpg", h: 900, from: 4, alt: `Adam and Eve, in clothes of big fig leaves, look at the ground and feel ashamed, and a half-eaten red fruit lies on the grass.` }
+  ],
   alt: "Adam and Eve stand under a fruit tree. Eve holds a red fruit. A green snake looks down from a branch.",
   en: {
    title: "The snake and the fruit",
@@ -182,6 +207,11 @@ window.STORIES = [
  },
  {
   id: 6, img: "img/06.jpg", h: 897,
+  pics: [
+   { img: "img/06a.jpg", h: 900, from: 0, alt: `Adam and Eve, in clothes of big fig leaves, hide behind trees in the evening and look afraid, and golden light shines through the garden.` },
+   { img: "img/06b.jpg", h: 900, from: 2, alt: `Adam and Eve, in clothes of big fig leaves, kneel and listen in golden light, and a green snake slides away through the dust.` },
+   { img: "img/06.jpg", h: 897, from: 3, alt: `Adam and Eve, sad and in clothes of skin, walk out of the garden hand in hand. An angel with a sword of fire stands at the gate.` }
+  ],
   alt: "Adam and Eve, sad and in clothes of skin, walk out of the garden hand in hand. An angel with a sword of fire stands at the gate.",
   en: {
    title: "God's first promise; leaving Eden",

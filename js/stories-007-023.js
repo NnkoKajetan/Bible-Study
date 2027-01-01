@@ -2,6 +2,11 @@
 window.addStories([
  {
   id: 7, img: "img/07.jpg", h: 897,
+  pics: [
+   { img: "img/07a.jpg", h: 900, from: 0, alt: `Young Cain digs in a field of vegetables, and his brother Abel walks past with white sheep.` },
+   { img: "img/07.jpg", h: 897, from: 1, alt: `Two brothers stand next to stone altars in a field. Abel holds a lamb and smiles. Cain frowns with his arms crossed.` },
+   { img: "img/07b.jpg", h: 900, from: 4, alt: `Cain walks away alone with a bag over his shoulder across an empty dry land, and he looks back with a sad face.` }
+  ],
   alt: `Two brothers stand next to stone altars in a field. Abel holds a lamb and smiles. Cain frowns with his arms crossed.`,
   en: {
    title: `Cain and Abel`,
@@ -45,6 +50,11 @@ window.addStories([
  },
  {
   id: 8, img: "img/08.jpg", h: 897,
+  pics: [
+   { img: "img/08a.jpg", h: 900, from: 0, alt: `Adam and Eve, in clothes of skin, sit close together outside a small hut in the rain and look very sad.` },
+   { img: "img/08.jpg", h: 897, from: 1, alt: `Adam and Eve smile and hold a new baby in front of a small hut at sunrise.` },
+   { img: "img/08b.jpg", h: 900, from: 2, alt: `Seth, a grown man, kneels with his wife and little son Enosh next to a stone altar, and they pray with their hands lifted.` }
+  ],
   alt: `Adam and Eve smile and hold a new baby in front of a small hut at sunrise.`,
   en: {
    title: `Seth is born`,
@@ -79,6 +89,11 @@ window.addStories([
  },
  {
   id: 9, img: "img/09.jpg", h: 897,
+  pics: [
+   { img: "img/09a.jpg", h: 900, from: 0, alt: `Old Adam with a white beard sits under a tree and tells a story to many children and grandchildren.` },
+   { img: "img/09.jpg", h: 897, from: 1, alt: `A long line of fathers and sons walks along a path over green hills, from an old man with a white beard to a small boy.` },
+   { img: "img/09b.jpg", h: 900, from: 2, alt: `A very, very old man with a long white beard sits on a rock and laughs, and small children bring him flowers.` }
+  ],
   alt: `A long line of fathers and sons walks along a path over green hills, from an old man with a white beard to a small boy.`,
   en: {
    title: `From Adam to Noah: the family line`,
@@ -116,6 +131,11 @@ window.addStories([
  },
  {
   id: 10, img: "img/10.jpg", h: 897,
+  pics: [
+   { img: "img/10a.jpg", h: 900, from: 0, alt: `Cain and his men lay the first mud bricks of a wall on a dry plain, and his wife holds a small boy.` },
+   { img: "img/10.jpg", h: 897, from: 1, alt: `People build a small city of mud-brick houses. One man plays a harp, one makes bronze tools, and cattle stand near a tent.` },
+   { img: "img/10b.jpg", h: 900, from: 2, alt: `Lamech, a proud strong man with a black beard, stands with his hands on his hips and boasts, and his two wives look worried.` }
+  ],
   alt: `People build a small city of mud-brick houses. One man plays a harp, one makes bronze tools, and cattle stand near a tent.`,
   en: {
    title: `Cain's family builds a city`,
@@ -150,6 +170,11 @@ window.addStories([
  },
  {
   id: 11, img: "img/11.jpg", h: 900,
+  pics: [
+   { img: "img/11a.jpg", h: 900, from: 0, alt: `Enoch, a kind man with a dark beard, sits at home and holds his laughing baby son Methuselah.` },
+   { img: "img/11.jpg", h: 900, from: 1, alt: `Enoch walks on a hill path at sunrise and smiles up at a warm golden light.` },
+   { img: "img/11b.jpg", h: 900, from: 2, alt: `An empty hill path at sunrise with a walking stick on the grass, and bright golden light shines down from the clouds.` }
+  ],
   alt: `Enoch walks on a hill path at sunrise and smiles up at a warm golden light.`,
   en: {
    title: `Enoch walks with God`,
@@ -184,6 +209,11 @@ window.addStories([
  },
  {
   id: 12, img: "img/12.jpg", h: 900,
+  pics: [
+   { img: "img/12a.jpg", h: 900, from: 0, alt: `Lamech, a tired farmer with a brown beard, wipes his face and digs hard stony ground under a hot sun.` },
+   { img: "img/12.jpg", h: 900, from: 1, alt: `A happy father lifts baby Noah up in front of a small house. The mother stands next to them, with fields behind.` },
+   { img: "img/12b.jpg", h: 900, from: 2, alt: `Noah, a grown man with a dark beard and a blue robe, stands with his three small sons, who play around him in a field.` }
+  ],
   alt: `A happy father lifts baby Noah up in front of a small house. The mother stands next to them, with fields behind.`,
   en: {
    title: `Noah is born`,
@@ -218,6 +248,11 @@ window.addStories([
  },
  {
   id: 13, img: "img/13.jpg", h: 900,
+  pics: [
+   { img: "img/13a.jpg", h: 900, from: 0, alt: `Two men in a crowded town pull at the same bag and shout, and a woman turns away from a crying child.` },
+   { img: "img/13b.jpg", h: 900, from: 1, alt: `Dark clouds gather over a busy town, and one ray of light shines through the clouds.` },
+   { img: "img/13.jpg", h: 900, from: 2, alt: `People argue in a grey, crowded town. On a hill away from them, Noah kneels and prays in a beam of golden light.` }
+  ],
   alt: `People argue in a grey, crowded town. On a hill away from them, Noah kneels and prays in a beam of golden light.`,
   en: {
    title: `The world turns wicked`,
@@ -252,6 +287,11 @@ window.addStories([
  },
  {
   id: 14, img: "img/14.jpg", h: 897,
+  pics: [
+   { img: "img/14a.jpg", h: 900, from: 0, alt: `Noah walks alone on a green hill at sunrise and listens to God in golden light.` },
+   { img: "img/14b.jpg", h: 900, from: 2, alt: `Noah shows his wife, his three sons and their wives a drawing of a big ark on the sand, and they listen in surprise.` },
+   { img: "img/14.jpg", h: 897, from: 3, alt: `Noah and his three sons build a very large wooden ark with hammers and saws.` }
+  ],
   alt: `Noah and his three sons build a very large wooden ark with hammers and saws.`,
   en: {
    title: `God tells Noah to build an ark`,
@@ -289,6 +329,11 @@ window.addStories([
  },
  {
   id: 15, img: "img/15.jpg", h: 900,
+  pics: [
+   { img: "img/15a.jpg", h: 900, from: 0, alt: `Noah and his family carry baskets of food and jars of water into a huge wooden ark.` },
+   { img: "img/15.jpg", h: 900, from: 1, alt: `Pairs of elephants, giraffes, lions, zebras and birds walk up a ramp into the ark. Noah and his wife welcome them.` },
+   { img: "img/15b.jpg", h: 900, from: 3, alt: `The big wooden door of the ark is closed, golden light shines on it, and the first dark clouds come.` }
+  ],
   alt: `Pairs of elephants, giraffes, lions, zebras and birds walk up a ramp into the ark. Noah and his wife welcome them.`,
   en: {
    title: `The animals go into the ark`,
@@ -326,6 +371,11 @@ window.addStories([
  },
  {
   id: 16, img: "img/16.jpg", h: 900,
+  pics: [
+   { img: "img/16a.jpg", h: 900, from: 0, alt: `Rain falls from dark clouds on the big wooden ark on dry land, and water begins to cover the grass.` },
+   { img: "img/16.jpg", h: 900, from: 1, alt: `The ark floats on high waves in heavy rain under dark clouds. A warm light shines from its window.` },
+   { img: "img/16b.jpg", h: 900, from: 3, alt: `Inside the ark, Noah and his family sit by lamp light and feed calm animals, and a lion sleeps next to a sheep.` }
+  ],
   alt: `The ark floats on high waves in heavy rain under dark clouds. A warm light shines from its window.`,
   en: {
    title: `The great flood`,
@@ -409,6 +459,11 @@ window.addStories([
  },
  {
   id: 18, img: "img/18.jpg", h: 900,
+  pics: [
+   { img: "img/18a.jpg", h: 900, from: 0, alt: `Noah opens the big door of the ark and smiles at the green land and the bright sun.` },
+   { img: "img/18b.jpg", h: 900, from: 1, alt: `Rabbits, deer, horses, elephants and birds run and fly happily down a ramp from the ark onto green grass.` },
+   { img: "img/18.jpg", h: 900, from: 2, alt: `Noah and his family kneel next to a stone altar on a green mountain. The ark rests behind them and animals walk out.` }
+  ],
   alt: `Noah and his family kneel next to a stone altar on a green mountain. The ark rests behind them and animals walk out.`,
   en: {
    title: `Out of the ark; Noah thanks God`,
@@ -446,6 +501,11 @@ window.addStories([
  },
  {
   id: 19, img: "img/19.jpg", h: 900,
+  pics: [
+   { img: "img/19a.jpg", h: 900, from: 0, alt: `Noah's three sons and their wives stand together on a green mountain and smile, and golden light shines on them.` },
+   { img: "img/19b.jpg", h: 900, from: 2, alt: `Noah kneels on the grass and looks up at bright clouds after the rain, and a small lamb and a dove are next to him.` },
+   { img: "img/19.jpg", h: 900, from: 3, alt: `A bright rainbow crosses the sky above the ark on the mountain. Noah's family and the animals look up.` }
+  ],
   alt: `A bright rainbow crosses the sky above the ark on the mountain. Noah's family and the animals look up.`,
   en: {
    title: `The rainbow promise`,
@@ -483,6 +543,11 @@ window.addStories([
  },
  {
   id: 20, img: "img/20.jpg", h: 900,
+  pics: [
+   { img: "img/20.jpg", h: 900, from: 0, alt: `Noah and his three grown sons work in a vineyard with purple grapes on a hill. Tents stand behind them.` },
+   { img: "img/20a.jpg", h: 900, from: 1, alt: `Old Noah sleeps under a blanket in his tent, and an empty cup lies next to him.` },
+   { img: "img/20b.jpg", h: 900, from: 3, alt: `Two brothers walk backwards into a tent and hold a big cloth between them, and they look away.` }
+  ],
   alt: `Noah and his three grown sons work in a vineyard with purple grapes on a hill. Tents stand behind them.`,
   en: {
    title: `Noah's sons and the vineyard`,
@@ -523,6 +588,11 @@ window.addStories([
  },
  {
   id: 21, img: "img/21.jpg", h: 900,
+  pics: [
+   { img: "img/21.jpg", h: 900, from: 0, alt: `Three family groups with camels, donkeys and carts travel in three directions across a wide land with rivers, mountains and the sea.` },
+   { img: "img/21a.jpg", h: 900, from: 1, alt: `Nimrod, a strong hunter with a bow, stands on a hill and looks at a great city with high walls.` },
+   { img: "img/21b.jpg", h: 900, from: 2, alt: `Families of different nations wave to each other from three hills, each with their own tents and their own colours.` }
+  ],
   alt: `Three family groups with camels, donkeys and carts travel in three directions across a wide land with rivers, mountains and the sea.`,
   en: {
    title: `The nations spread out`,
@@ -557,6 +627,11 @@ window.addStories([
  },
  {
   id: 22, img: "img/22.jpg", h: 900,
+  pics: [
+   { img: "img/22a.jpg", h: 900, from: 0, alt: `Happy men and women make mud bricks in the sun and carry them on a wide flat plain.` },
+   { img: "img/22b.jpg", h: 900, from: 1, alt: `Proud builders stand on a high brick tower and point up at the sky, and many workers carry bricks up a ramp.` },
+   { img: "img/22.jpg", h: 900, from: 3, alt: `A very tall brick tower, not finished, rises to the clouds. The builders look confused and walk away in groups.` }
+  ],
   alt: `A very tall brick tower, not finished, rises to the clouds. The builders look confused and walk away in groups.`,
   en: {
    title: `The tower of Babel`,
@@ -597,6 +672,10 @@ window.addStories([
  },
  {
   id: 23, img: "img/23.jpg", h: 900,
+  pics: [
+   { img: "img/23a.jpg", h: 900, from: 0, alt: `Shem, an old man with a white beard, sits in front of a tent and holds his baby grandson.` },
+   { img: "img/23.jpg", h: 900, from: 2, alt: `A grandfather, a father and the boy Abram sit at an evening fire near the walls of the city of Ur, under the stars.` }
+  ],
   alt: `A grandfather, a father and the boy Abram sit at an evening fire near the walls of the city of Ur, under the stars.`,
   en: {
    title: `From Shem to Abram: the family line`,
