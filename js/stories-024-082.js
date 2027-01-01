@@ -748,6 +748,7 @@ window.addStories([
   id: 41, img: "img/41.jpg", h: 900,
   pics: [
    { img: "img/41a.jpg", h: 900, from: 0, alt: `Old Abraham walks up a mountain path with his son Isaac, who carries wood on his back.` },
+   { img: "img/41b.jpg", h: 900, from: 3, alt: `Old Abraham stands next to a stone altar with wood on it and looks up in surprise at bright golden light, and Isaac stands next to him.` },
    { img: "img/41.jpg", h: 900, from: 5, alt: `Abraham hugs his son Isaac next to a stone altar on a mountain. A ram stands by a bush, and golden light shines from above.` }
   ],
   alt: `Abraham hugs his son Isaac next to a stone altar on a mountain. A ram stands by a bush, and golden light shines from above.`,
@@ -796,6 +797,11 @@ window.addStories([
  },
  {
   id: 42, img: "img/42.jpg", h: 900,
+  pics: [
+   { img: "img/42a.jpg", h: 900, from: 0, alt: `Old Abraham sits alone by lamp light in his tent and cries, and he holds Sarah's scarf in his hands.` },
+   { img: "img/42b.jpg", h: 900, from: 2, alt: `Old Abraham puts silver pieces on a scale on a table, and a landowner in a yellow robe watches at a town gate.` },
+   { img: "img/42.jpg", h: 900, from: 3, alt: `Old Abraham and Isaac stand quietly with flowers at the mouth of a cave in a field with green trees.` }
+  ],
   alt: `Old Abraham and Isaac stand quietly with flowers at the mouth of a cave in a field with green trees.`,
   en: {
    title: `Sarah dies; the cave of Machpelah`,
@@ -833,6 +839,11 @@ window.addStories([
  },
  {
   id: 43, img: "img/43.jpg", h: 900,
+  pics: [
+   { img: "img/43a.jpg", h: 900, from: 0, alt: `Old Abraham talks to his old servant in front of the tents, and ten camels carry bags and gifts.` },
+   { img: "img/43.jpg", h: 900, from: 2, alt: `Rebekah pours water from a jar for ten camels at a stone well. An old servant watches and gives thanks.` },
+   { img: "img/43b.jpg", h: 900, from: 4, alt: `Isaac walks in a field at sunset and sees camels, and young Rebekah in a pink dress smiles at him from a camel.` }
+  ],
   alt: `Rebekah pours water from a jar for ten camels at a stone well. An old servant watches and gives thanks.`,
   en: {
    title: `A wife for Isaac`,
@@ -873,6 +884,11 @@ window.addStories([
  },
  {
   id: 44, img: "img/44.jpg", h: 900,
+  pics: [
+   { img: "img/44a.jpg", h: 900, from: 0, alt: `Isaac kneels in a field and prays, and his wife Rebekah stands behind him with a sad face.` },
+   { img: "img/44.jpg", h: 900, from: 2, alt: `Isaac and Rebekah hold their twin babies and smile. One baby is red and hairy. The other baby has smooth skin.` },
+   { img: "img/44b.jpg", h: 900, from: 3, alt: `Grown Esau, with red hair and a fur vest, carries a bow over a field, and quiet Jacob, in a green robe, stirs a pot near a tent.` }
+  ],
   alt: `Isaac and Rebekah hold their twin babies and smile. One baby is red and hairy. The other baby has smooth skin.`,
   en: {
    title: `Twins: Esau and Jacob`,
@@ -910,6 +926,10 @@ window.addStories([
  },
  {
   id: 45, img: "img/45.jpg", h: 900,
+  pics: [
+   { img: "img/45a.jpg", h: 900, from: 0, alt: `Job, a kind man with a black beard, eats at a big table with his seven sons and three daughters, and all are happy.` },
+   { img: "img/45.jpg", h: 900, from: 4, alt: `Job sits on the ground in ashes and looks sad. Three friends sit quietly near him under a grey sky.` }
+  ],
   alt: `Job sits on the ground in ashes and looks sad. Three friends sit quietly near him under a grey sky.`,
   en: {
    title: `Job loses everything`,
@@ -950,6 +970,11 @@ window.addStories([
  },
  {
   id: 46, img: "img/46.jpg", h: 900,
+  pics: [
+   { img: "img/46a.jpg", h: 900, from: 0, alt: `Job, a thin man with a black beard in old clothes, sits alone in ashes at night and cries.` },
+   { img: "img/46.jpg", h: 900, from: 1, alt: `Three friends point and talk to Job. Job sits in the ashes with his hands open and looks up at the sky.` },
+   { img: "img/46b.jpg", h: 900, from: 3, alt: `Young Elihu, a young man in a blue robe, stands up and points at the sky, and Job and three older men listen.` }
+  ],
   alt: `Three friends point and talk to Job. Job sits in the ashes with his hands open and looks up at the sky.`,
   en: {
    title: `Job's friends talk`,
@@ -990,6 +1015,11 @@ window.addStories([
  },
  {
   id: 47, img: "img/47.jpg", h: 900,
+  pics: [
+   { img: "img/47.jpg", h: 900, from: 0, alt: `Job kneels and looks up at a great swirling storm cloud full of golden light. An eagle, a wild horse and a mountain goat are on the hills.` },
+   { img: "img/47a.jpg", h: 900, from: 1, alt: `Big sea waves stop at a sandy beach, lightning flashes in dark clouds, and bright stars shine above.` },
+   { img: "img/47b.jpg", h: 900, from: 3, alt: `A huge strong animal like a hippo stands in a river, and a giant sea creature swims in the waves behind it.` }
+  ],
   alt: `Job kneels and looks up at a great swirling storm cloud full of golden light. An eagle, a wild horse and a mountain goat are on the hills.`,
   en: {
    title: `God speaks from the storm`,
@@ -1030,6 +1060,11 @@ window.addStories([
  },
  {
   id: 48, img: "img/48.jpg", h: 900,
+  pics: [
+   { img: "img/48a.jpg", h: 900, from: 0, alt: `Job, a thin man with a black beard, kneels with his head bowed in warm golden light after the rain.` },
+   { img: "img/48b.jpg", h: 900, from: 1, alt: `Job lifts his hands and prays for his three friends, who kneel next to a stone altar.` },
+   { img: "img/48.jpg", h: 900, from: 2, alt: `Job and his wife stand and smile before their tent with their seven sons and three daughters. Sheep and camels stand on the hills.` }
+  ],
   alt: `Job and his wife stand and smile before their tent with their seven sons and three daughters. Sheep and camels stand on the hills.`,
   en: {
    title: `God blesses Job again`,
@@ -1067,6 +1102,11 @@ window.addStories([
  },
  {
   id: 49, img: "img/49.jpg", h: 900,
+  pics: [
+   { img: "img/49a.jpg", h: 900, from: 0, alt: `Old Abraham sits in front of his tent with his new wife Keturah, and six small boys play around them.` },
+   { img: "img/49b.jpg", h: 900, from: 1, alt: `Very old Abraham hugs his son Isaac, and young men ride away on camels with bags of gifts toward the sunrise.` },
+   { img: "img/49.jpg", h: 900, from: 3, alt: `Isaac and Ishmael, two grown brothers, stand side by side at the mouth of a cave in a quiet field at sunset.` }
+  ],
   alt: `Isaac and Ishmael, two grown brothers, stand side by side at the mouth of a cave in a quiet field at sunset.`,
   en: {
    title: `Abraham's last years`,
@@ -1104,6 +1144,11 @@ window.addStories([
  },
  {
   id: 50, img: "img/50.jpg", h: 900,
+  pics: [
+   { img: "img/50a.jpg", h: 900, from: 0, alt: `Ishmael, a strong young man, shoots an arrow with a bow in the desert, and his mother Hagar watches him with a smile.` },
+   { img: "img/50.jpg", h: 900, from: 1, alt: `Ishmael, a strong man with a grey beard, stands with his twelve sons near their tents and camels in the desert.` },
+   { img: "img/50b.jpg", h: 900, from: 2, alt: `Families live in small desert villages with tents, palm trees, camels and wells under a wide sky.` }
+  ],
   alt: `Ishmael, a strong man with a grey beard, stands with his twelve sons near their tents and camels in the desert.`,
   en: {
    title: `Ishmael's twelve sons`,
@@ -1141,6 +1186,11 @@ window.addStories([
  },
  {
   id: 51, img: "img/51.jpg", h: 900,
+  pics: [
+   { img: "img/51a.jpg", h: 900, from: 0, alt: `Quiet Jacob, in a green robe, cuts onions and stirs a pot of red soup over a fire next to his tent.` },
+   { img: "img/51.jpg", h: 900, from: 1, alt: `Tired Esau with red hair and a bow reaches for a bowl of red lentil soup. Jacob stands by the cooking pot.` },
+   { img: "img/51b.jpg", h: 900, from: 4, alt: `Esau, with red hair and a fur vest, walks away with his bow and wipes his mouth, and an empty bowl lies on the ground.` }
+  ],
   alt: `Tired Esau with red hair and a bow reaches for a bowl of red lentil soup. Jacob stands by the cooking pot.`,
   en: {
    title: `Esau sells his birthright for soup`,
@@ -1181,6 +1231,10 @@ window.addStories([
  },
  {
   id: 52, img: "img/52.jpg", h: 900,
+  pics: [
+   { img: "img/52a.jpg", h: 900, from: 0, alt: `Isaac, in a blue robe, stands happily in a tall field of golden grain and holds a big bundle.` },
+   { img: "img/52.jpg", h: 900, from: 3, alt: `Isaac smiles as his men find fresh water in a new well. Sheep and goats come near to drink.` }
+  ],
   alt: `Isaac smiles as his men find fresh water in a new well. Sheep and goats come near to drink.`,
   en: {
    title: `Isaac digs the wells again`,
