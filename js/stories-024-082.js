@@ -928,6 +928,7 @@ window.addStories([
   id: 45, img: "img/45.jpg", h: 900,
   pics: [
    { img: "img/45a.jpg", h: 900, from: 0, alt: `Job, a kind man with a black beard, eats at a big table with his seven sons and three daughters, and all are happy.` },
+   { img: "img/45b.jpg", h: 900, from: 2, alt: `Job kneels on the ground in front of a fallen house after a big storm, and he cries with his hands on his face.` },
    { img: "img/45.jpg", h: 900, from: 4, alt: `Job sits on the ground in ashes and looks sad. Three friends sit quietly near him under a grey sky.` }
   ],
   alt: `Job sits on the ground in ashes and looks sad. Three friends sit quietly near him under a grey sky.`,
