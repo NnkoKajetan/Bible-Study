@@ -216,12 +216,21 @@
     if(to>=pages.length){var nx=after();if(nx)location.hash="story-"+nx.id;return}
     at=to;mark();glide(stops[at]);
   }
-  $("next").addEventListener("click",function(){go(at+1)});
-  $("back").addEventListener("click",function(){go(at-1)});
+  // One step on or back. A move that is taller than the page is first read down (or up) to its end.
+  function walk(by){
+    var H=flow.clientHeight, m=moves[at], y=flow.scrollTop, end=m.offsetTop+m.offsetHeight-H*.88;
+    if(!gliding&&m.offsetHeight>H*.94){
+      if(by>0&&y<end-4){hush();voiceButton();return glide(Math.min(end,y+H*.6))}
+      if(by<0&&y>stops[at]+4){hush();voiceButton();return glide(Math.max(stops[at],y-H*.6))}
+    }
+    go(at+by);
+  }
+  $("next").addEventListener("click",function(){walk(1)});
+  $("back").addEventListener("click",function(){walk(-1)});
   document.addEventListener("keydown",function(e){
     if($("v-read").hidden||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
     var k=e.key, by=k==="ArrowDown"||k==="PageDown"?1:k==="ArrowUp"||k==="PageUp"?-1:k==="ArrowRight"?(rtl()?-1:1):k==="ArrowLeft"?(rtl()?1:-1):0;
-    if(by){e.preventDefault();go(at+by)}
+    if(by){e.preventDefault();walk(by)}
   });
   var bt;window.addEventListener("resize",function(){clearTimeout(bt);bt=setTimeout(measure,80)});
   if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener("loadingdone",function(){if(!gliding)measure()});
