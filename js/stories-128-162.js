@@ -1,7 +1,12 @@
 // Stories 128 to 162: era 4, a new home (Joshua, Judges, Ruth).
 window.addStories([
  {
-  id: 128,
+  id: 128, img: "img/128.jpg", h: 900,
+  pics: [
+   { img: "img/128a.jpg", h: 900, from: 0, alt: `Joshua, with a brown beard and a green tunic, stands at a wide river and looks at the other side, and many tents are behind him.` },
+   { img: "img/128.jpg", h: 900, from: 1, alt: `Joshua, in a green tunic, stands on a hill at sunrise and looks at golden light in the sky. Behind him are many tents, and in front of him are a river and a green land.` },
+   { img: "img/128b.jpg", h: 900, from: 3, alt: `Joshua, with a brown beard and a green tunic, talks to happy families, and they pack bread and water skins into bags.` }
+  ],
   alt: `Joshua, in a green tunic, stands on a hill at sunrise and looks at golden light in the sky. Behind him are many tents, and in front of him are a river and a green land.`,
   en: {
    title: `"Be strong and courageous"`,
@@ -41,7 +46,12 @@ window.addStories([
   }
  },
  {
-  id: 129,
+  id: 129, img: "img/129.jpg", h: 900,
+  pics: [
+   { img: "img/129a.jpg", h: 900, from: 0, alt: `Two men in plain travel clothes walk toward a big city with very high stone walls and palm trees.` },
+   { img: "img/129b.jpg", h: 900, from: 1, alt: `Rahab, a woman with a purple scarf, hides two men under long dry stalks on the flat roof of her house in the evening.` },
+   { img: "img/129.jpg", h: 900, from: 4, alt: `Rahab, a woman with a purple scarf, lets two men climb down a rope from a window in a high city wall at night. A red cord hangs from the window.` }
+  ],
   alt: `Rahab, a woman with a purple scarf, lets two men climb down a rope from a window in a high city wall at night. A red cord hangs from the window.`,
   en: {
    title: `Rahab and the spies`,
@@ -81,7 +91,12 @@ window.addStories([
   }
  },
  {
-  id: 130,
+  id: 130, img: "img/130.jpg", h: 900,
+  pics: [
+   { img: "img/130a.jpg", h: 900, from: 0, alt: `Joshua, with a brown beard and a green tunic, stands at a wide river that is full of water, and many families wait with bags and children.` },
+   { img: "img/130.jpg", h: 900, from: 2, alt: `Priests in white robes carry a golden chest on poles and stand on the dry bed of a river. The water stands like a high wall on one side, and many families walk across.` },
+   { img: "img/130b.jpg", h: 900, from: 4, alt: `Joshua, with a brown beard and a green tunic, sets up big stones next to a river, and children look at them with wonder.` }
+  ],
   alt: `Priests in white robes carry a golden chest on poles and stand on the dry bed of a river. The water stands like a high wall on one side, and many families walk across.`,
   en: {
    title: `Crossing the Jordan`,
@@ -121,7 +136,12 @@ window.addStories([
   }
  },
  {
-  id: 131,
+  id: 131, img: "img/131.jpg", h: 900,
+  pics: [
+   { img: "img/131a.jpg", h: 900, from: 0, alt: `A big city with high stone walls and closed wooden gates stands in the sun, and no people are outside.` },
+   { img: "img/131.jpg", h: 900, from: 3, alt: `Priests in white robes blow rams' horns and walk in front of a golden chest around a big walled city. The high walls crack and begin to fall, and the people shout.` },
+   { img: "img/131b.jpg", h: 900, from: 4, alt: `Rahab, a woman with a purple scarf, and her happy family walk out of a small house with a red cord in the window.` }
+  ],
   alt: `Priests in white robes blow rams' horns and walk in front of a golden chest around a big walled city. The high walls crack and begin to fall, and the people shout.`,
   en: {
    title: `The walls of Jericho`,
@@ -161,7 +181,12 @@ window.addStories([
   }
  },
  {
-  id: 132,
+  id: 132, img: "img/132.jpg", h: 900,
+  pics: [
+   { img: "img/132.jpg", h: 900, from: 0, alt: `Achan, a man in a grey robe, kneels in his tent at night and hides a beautiful coat, silver and a gold bar in a hole in the ground. He looks afraid.` },
+   { img: "img/132a.jpg", h: 900, from: 1, alt: `Joshua, with a brown beard and a green tunic, kneels with his face in his hands in front of a holy tent at evening.` },
+   { img: "img/132b.jpg", h: 900, from: 3, alt: `A big pile of stones lies in a quiet empty valley under grey clouds, with no people.` }
+  ],
   alt: `Achan, a man in a grey robe, kneels in his tent at night and hides a beautiful coat, silver and a gold bar in a hole in the ground. He looks afraid.`,
   en: {
    title: `Achan's secret and the city of Ai`,
@@ -201,7 +226,12 @@ window.addStories([
   }
  },
  {
-  id: 133,
+  id: 133, img: "img/133.jpg", h: 900,
+  pics: [
+   { img: "img/133a.jpg", h: 900, from: 0, alt: `Men in a town house laugh quietly and put on old torn clothes and broken sandals, and dry bread lies on a table.` },
+   { img: "img/133.jpg", h: 900, from: 1, alt: `Men in old torn clothes and worn sandals stand with tired donkeys in front of Joshua, who wears a green tunic. They show him dry, broken bread and smile slyly.` },
+   { img: "img/133b.jpg", h: 900, from: 4, alt: `Men in simple clothes carry bundles of wood and jars of water to a holy tent, and a priest in a white robe smiles at them.` }
+  ],
   alt: `Men in old torn clothes and worn sandals stand with tired donkeys in front of Joshua, who wears a green tunic. They show him dry, broken bread and smile slyly.`,
   en: {
    title: `The Gibeonites' trick`,
@@ -241,7 +271,12 @@ window.addStories([
   }
  },
  {
-  id: 134,
+  id: 134, img: "img/134.jpg", h: 900,
+  pics: [
+   { img: "img/134a.jpg", h: 900, from: 0, alt: `Five kings with crowns and different coloured robes stand together on a hill and look angrily at a town far away.` },
+   { img: "img/134b.jpg", h: 900, from: 1, alt: `Joshua, with a brown beard and a green tunic, leads many men with torches up a mountain path at night.` },
+   { img: "img/134.jpg", h: 900, from: 3, alt: `Joshua, in a green tunic, stands on a hill and lifts one hand toward a big bright sun. A pale moon is on the other side of the sky, over a wide valley.` }
+  ],
   alt: `Joshua, in a green tunic, stands on a hill and lifts one hand toward a big bright sun. A pale moon is on the other side of the sky, over a wide valley.`,
   en: {
    title: `The sun stands still`,
@@ -281,7 +316,12 @@ window.addStories([
   }
  },
  {
-  id: 135,
+  id: 135, img: "img/135.jpg", h: 900,
+  pics: [
+   { img: "img/135a.jpg", h: 900, from: 0, alt: `Young Caleb, in an orange tunic, and young Joshua, in a green tunic, carry a very big bunch of grapes on a pole through a green valley.` },
+   { img: "img/135.jpg", h: 900, from: 2, alt: `Old Caleb, a strong man with a white beard and an orange tunic, points happily to a high green mountain. Joshua, in a green tunic, stands next to him and smiles.` },
+   { img: "img/135b.jpg", h: 900, from: 3, alt: `Joshua, with a grey beard and a green tunic, puts his hand on the shoulder of old Caleb, who has a white beard and an orange tunic, and blesses him.` }
+  ],
   alt: `Old Caleb, a strong man with a white beard and an orange tunic, points happily to a high green mountain. Joshua, in a green tunic, stands next to him and smiles.`,
   en: {
    title: `Caleb gets his mountain`,
@@ -318,7 +358,12 @@ window.addStories([
   }
  },
  {
-  id: 136,
+  id: 136, img: "img/136.jpg", h: 900,
+  pics: [
+   { img: "img/136a.jpg", h: 900, from: 0, alt: `A wide green land with hills, a river, golden fields and a stone well lies in the morning sun, and a family looks at it from a hill.` },
+   { img: "img/136.jpg", h: 900, from: 1, alt: `Joshua, with a grey beard and a green tunic, stands at a stone table with a big map of hills and rivers. Men and women of many families look at it with joy.` },
+   { img: "img/136b.jpg", h: 900, from: 3, alt: `Levites in white robes sing and play small harps at the gate of a stone town, and children listen.` }
+  ],
   alt: `Joshua, with a grey beard and a green tunic, stands at a stone table with a big map of hills and rivers. Men and women of many families look at it with joy.`,
   en: {
    title: `The land is shared out`,
@@ -358,7 +403,12 @@ window.addStories([
   }
  },
  {
-  id: 137,
+  id: 137, img: "img/137.jpg", h: 900,
+  pics: [
+   { img: "img/137a.jpg", h: 900, from: 0, alt: `Joshua, with a grey beard and a green tunic, waves goodbye to many men and families, who walk with sheep toward a river.` },
+   { img: "img/137b.jpg", h: 900, from: 1, alt: `Men by a river build a very big altar of stones, and they carry heavy stones together.` },
+   { img: "img/137.jpg", h: 900, from: 2, alt: `Two groups of men meet on a river bank next to a very big stone altar. One man explains with open hands, and the others listen and begin to smile.` }
+  ],
   alt: `Two groups of men meet on a river bank next to a very big stone altar. One man explains with open hands, and the others listen and begin to smile.`,
   en: {
    title: `The altar by the Jordan`,
@@ -398,7 +448,12 @@ window.addStories([
   }
  },
  {
-  id: 138,
+  id: 138, img: "img/138.jpg", h: 900,
+  pics: [
+   { img: "img/138a.jpg", h: 900, from: 0, alt: `Many families with children and old people walk together on roads to a green valley between two mountains.` },
+   { img: "img/138.jpg", h: 900, from: 2, alt: `Joshua, now old with a white beard and a green robe, stands by a big stone under an oak tree and speaks. Many families listen to him, and children sit in the front.` },
+   { img: "img/138b.jpg", h: 900, from: 4, alt: `Old Joshua, with a white beard and a green robe, writes in a scroll under an oak tree next to a tall stone.` }
+  ],
   alt: `Joshua, now old with a white beard and a green robe, stands by a big stone under an oak tree and speaks. Many families listen to him, and children sit in the front.`,
   en: {
    title: `"As for me and my house"`,
@@ -438,7 +493,12 @@ window.addStories([
   }
  },
  {
-  id: 139,
+  id: 139, img: "img/139.jpg", h: 900,
+  pics: [
+   { img: "img/139a.jpg", h: 900, from: 0, alt: `Micah, a man in a yellow robe, gives a bag of silver coins back to his old mother, and he looks ashamed.` },
+   { img: "img/139b.jpg", h: 900, from: 1, alt: `A young man in a white robe stands in a small room in front of a shelf with a little silver statue, and Micah, in a yellow robe, pays him coins.` },
+   { img: "img/139.jpg", h: 900, from: 3, alt: `Micah, a man in a yellow robe, stands at the door of his house with empty hands and looks sad. Far away on the road, men walk away with a small silver statue and bags.` }
+  ],
   alt: `Micah, a man in a yellow robe, stands at the door of his house with empty hands and looks sad. Far away on the road, men walk away with a small silver statue and bags.`,
   en: {
    title: `Micah's idol and the tribe of Dan`,
@@ -478,7 +538,12 @@ window.addStories([
   }
  },
  {
-  id: 140,
+  id: 140, img: "img/140.jpg", h: 900,
+  pics: [
+   { img: "img/140a.jpg", h: 900, from: 0, alt: `A man and a woman with a donkey walk on a long road to a town in the evening, and they look tired.` },
+   { img: "img/140b.jpg", h: 900, from: 1, alt: `A kind old man with a white beard opens his door at evening and welcomes a tired man and a woman with a donkey.` },
+   { img: "img/140.jpg", h: 900, from: 4, alt: `Many sad men and women sit on the ground in front of God's tent at evening and cry. Broken shields and spears lie on the ground beside them.` }
+  ],
   alt: `Many sad men and women sit on the ground in front of God's tent at evening and cry. Broken shields and spears lie on the ground beside them.`,
   en: {
    title: `The Levite and the war with Benjamin`,
@@ -518,7 +583,12 @@ window.addStories([
   }
  },
  {
-  id: 141,
+  id: 141, img: "img/141.jpg", h: 900,
+  pics: [
+   { img: "img/141a.jpg", h: 900, from: 0, alt: `A grandfather sits alone by a fire and holds a scroll, and young people walk away and do not listen to him.` },
+   { img: "img/141b.jpg", h: 900, from: 1, alt: `Enemy soldiers on horses take bags of grain from a village, and a family watches sadly.` },
+   { img: "img/141.jpg", h: 900, from: 2, alt: `On the left, people bow to a stone statue under dark clouds. On the right, the same people kneel and pray, and warm golden light shines on a leader who helps them.` }
+  ],
   alt: `On the left, people bow to a stone statue under dark clouds. On the right, the same people kneel and pray, and warm golden light shines on a leader who helps them.`,
   en: {
    title: `Forgetting God again and again`,
@@ -558,7 +628,12 @@ window.addStories([
   }
  },
  {
-  id: 142,
+  id: 142, img: "img/142.jpg", h: 900,
+  pics: [
+   { img: "img/142a.jpg", h: 900, from: 0, alt: `A king with a tall crown and a black beard sits on a chariot with horses, and soldiers walk behind him toward green hills.` },
+   { img: "img/142b.jpg", h: 900, from: 1, alt: `A family works hard in a field in the hot sun and looks up at the sky and prays.` },
+   { img: "img/142.jpg", h: 900, from: 3, alt: `Othniel, a strong man with a brown beard and a red tunic, stands on a hill and holds up his hand. Happy families dance and work in green fields behind him.` }
+  ],
   alt: `Othniel, a strong man with a brown beard and a red tunic, stands on a hill and holds up his hand. Happy families dance and work in green fields behind him.`,
   en: {
    title: `Othniel`,
@@ -598,7 +673,12 @@ window.addStories([
   }
  },
  {
-  id: 143,
+  id: 143, img: "img/143.jpg", h: 900,
+  pics: [
+   { img: "img/143a.jpg", h: 900, from: 0, alt: `King Eglon, a very round king with a crown and a purple robe, sits at a big table full of food, and people bring him baskets.` },
+   { img: "img/143b.jpg", h: 900, from: 1, alt: `Ehud, with a short beard and a blue tunic, kneels and prays in front of his house in the morning.` },
+   { img: "img/143.jpg", h: 900, from: 4, alt: `Ehud, a man with a short beard and a blue tunic, stands on a green hill and blows a ram's horn with his left hand. Men come from the hills to follow him.` }
+  ],
   alt: `Ehud, a man with a short beard and a blue tunic, stands on a green hill and blows a ram's horn with his left hand. Men come from the hills to follow him.`,
   en: {
    title: `Ehud the left-handed hero`,
@@ -638,7 +718,12 @@ window.addStories([
   }
  },
  {
-  id: 144,
+  id: 144, img: "img/144.jpg", h: 900,
+  pics: [
+   { img: "img/144a.jpg", h: 900, from: 0, alt: `Shamgar, a farmer with a black beard and a brown tunic, leads two oxen with a long stick on a green hill.` },
+   { img: "img/144b.jpg", h: 900, from: 1, alt: `A family with a donkey walks quietly on a small hidden path between rocks and bushes and looks around carefully.` },
+   { img: "img/144.jpg", h: 900, from: 2, alt: `Shamgar, a farmer with a black beard and a brown tunic, stands in a field with two oxen and holds a long wooden stick. He looks brave, and a village is behind him.` }
+  ],
   alt: `Shamgar, a farmer with a black beard and a brown tunic, stands in a field with two oxen and holds a long wooden stick. He looks brave, and a village is behind him.`,
   en: {
    title: `Shamgar`,
@@ -675,7 +760,12 @@ window.addStories([
   }
  },
  {
-  id: 145,
+  id: 145, img: "img/145.jpg", h: 900,
+  pics: [
+   { img: "img/145a.jpg", h: 900, from: 0, alt: `Deborah, in a yellow dress and a white scarf, sits under a palm tree, and people wait in a line to ask her for help.` },
+   { img: "img/145.jpg", h: 900, from: 2, alt: `Deborah, a wise woman in a yellow dress and a white scarf, sits under a palm tree and points to a mountain. Barak, a soldier with a brown beard, stands in front of her and listens.` },
+   { img: "img/145b.jpg", h: 900, from: 4, alt: `Deborah, in a yellow dress and a white scarf, and Barak, a man with a brown beard, sing with joy, and people dance with tambourines.` }
+  ],
   alt: `Deborah, a wise woman in a yellow dress and a white scarf, sits under a palm tree and points to a mountain. Barak, a soldier with a brown beard, stands in front of her and listens.`,
   en: {
    title: `Deborah and Barak`,
@@ -715,7 +805,7 @@ window.addStories([
   }
  },
  {
-  id: 146,
+  id: 146, img: "img/146.jpg", h: 900,
   alt: `Gideon, a young man with a short black beard and a light brown tunic, beats wheat in a stone pit. A shining angel sits under a big oak tree and talks to him.`,
   en: {
    title: `Gideon is called`,
