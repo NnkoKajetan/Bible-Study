@@ -2,6 +2,11 @@
 window.addStories([
  {
   id: 163,
+  pics: [
+   { img: "img/163a.jpg", h: 900, from: 0, alt: `Hannah, in a light blue dress and a white scarf, sits sadly at a family table and does not eat, and her husband with a brown beard puts a kind hand on her arm.` },
+   { img: "img/163.jpg", h: 900, from: 2, alt: `Hannah, a woman in a light blue dress and a white scarf, kneels and prays with tears in front of a holy tent. Old Eli, a priest with a white beard and a white robe, sits by the door and looks at her.` },
+   { img: "img/163b.jpg", h: 900, from: 4, alt: `Hannah, in a light blue dress and a white scarf, holds a newborn baby boy and smiles with tears of joy.` }
+  ],
   alt: `Hannah, a woman in a light blue dress and a white scarf, kneels and prays with tears in front of a holy tent. Old Eli, a priest with a white beard and a white robe, sits by the door and looks at her.`,
   en: {
    title: `Hannah prays for a baby`,
@@ -42,6 +47,11 @@ window.addStories([
  },
  {
   id: 164,
+  pics: [
+   { img: "img/164a.jpg", h: 900, from: 0, alt: `Hannah, in a light blue dress and a white scarf, sits at home and feeds bread to her small son Samuel, and a little lamb plays by the door.` },
+   { img: "img/164.jpg", h: 900, from: 1, alt: `Hannah, in a light blue dress and a white scarf, leads her little boy Samuel, in a white tunic, by the hand to old Eli, a priest with a white beard and a white robe, in front of a holy tent.` },
+   { img: "img/164b.jpg", h: 900, from: 3, alt: `Hannah, in a light blue dress and a white scarf, gives a small new coat to the boy Samuel, with short dark curly hair and a white tunic, in front of a holy tent.` }
+  ],
   alt: `Hannah, in a light blue dress and a white scarf, leads her little boy Samuel, in a white tunic, by the hand to old Eli, a priest with a white beard and a white robe, in front of a holy tent.`,
   en: {
    title: `Samuel is given to God`,
@@ -82,6 +92,11 @@ window.addStories([
  },
  {
   id: 165,
+  pics: [
+   { img: "img/165.jpg", h: 900, from: 0, alt: `Two young priests in white robes greedily pull a big piece of meat out of a cooking pot with a long fork. A sad family stands next to them, and old Eli with a white beard watches from his chair.` },
+   { img: "img/165a.jpg", h: 900, from: 3, alt: `A prophet in a brown cloak talks with a serious face to old Eli, a priest with a white beard and a white robe, who sits on his chair and looks sad.` },
+   { img: "img/165b.jpg", h: 900, from: 4, alt: `The boy Samuel, with short dark curly hair and a white tunic, smiles and sweeps the floor in a holy tent, and golden light falls in.` }
+  ],
   alt: `Two young priests in white robes greedily pull a big piece of meat out of a cooking pot with a long fork. A sad family stands next to them, and old Eli with a white beard watches from his chair.`,
   en: {
    title: `Eli's wicked sons`,
@@ -122,6 +137,11 @@ window.addStories([
  },
  {
   id: 166,
+  pics: [
+   { img: "img/166a.jpg", h: 900, from: 0, alt: `The boy Samuel, with short dark curly hair and a white tunic, runs at night with a small lamp to the bed of old Eli, a priest with a white beard and a white robe, who sits up surprised.` },
+   { img: "img/166.jpg", h: 900, from: 3, alt: `The boy Samuel, with short dark curly hair and a white tunic, sits up on his mat at night and listens with big eyes. Soft golden light shines on him, and a lamp burns in the holy tent.` },
+   { img: "img/166b.jpg", h: 900, from: 4, alt: `In the morning the boy Samuel, with short dark curly hair and a white tunic, talks to old Eli, a priest with a white beard and a white robe, and they sit together on a bench in front of the tent.` }
+  ],
   alt: `The boy Samuel, with short dark curly hair and a white tunic, sits up on his mat at night and listens with big eyes. Soft golden light shines on him, and a lamp burns in the holy tent.`,
   en: {
    title: `God calls Samuel in the night`,
@@ -162,6 +182,11 @@ window.addStories([
  },
  {
   id: 167,
+  pics: [
+   { img: "img/167a.jpg", h: 900, from: 0, alt: `Worried men of Israel sit in a camp in the evening and talk, and broken shields lie on the ground.` },
+   { img: "img/167.jpg", h: 900, from: 3, alt: `Soldiers with feathered helmets carry a golden chest on poles away over a hill under dark clouds. In front, old Eli with a white beard and a white robe sits on a chair by a town gate and looks very worried.` },
+   { img: "img/167b.jpg", h: 900, from: 4, alt: `Women and men sit on the ground in a small town at evening and cry, and an empty wooden stand is in front of them.` }
+  ],
   alt: `Soldiers with feathered helmets carry a golden chest on poles away over a hill under dark clouds. In front, old Eli with a white beard and a white robe sits on a chair by a town gate and looks very worried.`,
   en: {
    title: `The ark is captured`,
@@ -202,6 +227,11 @@ window.addStories([
  },
  {
   id: 168,
+  pics: [
+   { img: "img/168a.jpg", h: 900, from: 0, alt: `A big stone statue lies on its face on a temple floor in front of a golden chest, and priests stand in the door and throw up their hands.` },
+   { img: "img/168b.jpg", h: 900, from: 2, alt: `Men load a golden chest and a small box of gold gifts on a new wooden cart, and two brown cows stand in front of it.` },
+   { img: "img/168.jpg", h: 900, from: 4, alt: `Two cows pull a new wooden cart with a golden chest along a country road. Farmers in a golden wheat field look up and wave their arms with joy.` }
+  ],
   alt: `Two cows pull a new wooden cart with a golden chest along a country road. Farmers in a golden wheat field look up and wave their arms with joy.`,
   en: {
    title: `The ark and the fallen idol`,
@@ -242,6 +272,11 @@ window.addStories([
  },
  {
   id: 169,
+  pics: [
+   { img: "img/169.jpg", h: 900, from: 0, alt: `Old Samuel, with a long white beard and a brown cloak, stands sadly in front of a crowd of men. The men point to a picture of a king with a crown on a banner and talk loudly.` },
+   { img: "img/169a.jpg", h: 900, from: 2, alt: `Old Samuel, with a long white beard and a brown cloak, kneels and prays with open hands in his room, and golden light falls on him.` },
+   { img: "img/169b.jpg", h: 900, from: 3, alt: `Old Samuel, with a long white beard and a brown cloak, talks with lifted hands to a crowd of men, who shake their heads.` }
+  ],
   alt: `Old Samuel, with a long white beard and a brown cloak, stands sadly in front of a crowd of men. The men point to a picture of a king with a crown on a banner and talk loudly.`,
   en: {
    title: `"Give us a king"`,
@@ -282,6 +317,11 @@ window.addStories([
  },
  {
   id: 170,
+  pics: [
+   { img: "img/170a.jpg", h: 900, from: 0, alt: `Samuel, with a long grey beard and a brown cloak, speaks to many people, and they throw small idols into a hole in the ground.` },
+   { img: "img/170b.jpg", h: 900, from: 3, alt: `Big dark clouds with bright lightning stand over a hill, and soldiers run away in all directions.` },
+   { img: "img/170.jpg", h: 900, from: 4, alt: `Samuel, a man with a long grey beard and a brown cloak, sets up a tall stone on a green hill. Happy people stand around him, and dark storm clouds move away behind them.` }
+  ],
   alt: `Samuel, a man with a long grey beard and a brown cloak, sets up a tall stone on a green hill. Happy people stand around him, and dark storm clouds move away behind them.`,
   en: {
    title: `Samuel's victory at Mizpah`,
@@ -322,6 +362,11 @@ window.addStories([
  },
  {
   id: 171,
+  pics: [
+   { img: "img/171a.jpg", h: 900, from: 0, alt: `Saul, a very tall young man with a black beard and a dark red tunic, walks over hills with a servant and looks for lost donkeys.` },
+   { img: "img/171.jpg", h: 900, from: 3, alt: `Samuel, with a long white beard and a brown cloak, pours oil from a small jar on the head of Saul, a very tall young man with a black beard and a dark red tunic, who kneels on a path at sunrise.` },
+   { img: "img/171b.jpg", h: 900, from: 4, alt: `Saul, a very tall young man with a black beard and a dark red tunic, hides shyly behind a big pile of bags and baskets, and laughing people find him.` }
+  ],
   alt: `Samuel, with a long white beard and a brown cloak, pours oil from a small jar on the head of Saul, a very tall young man with a black beard and a dark red tunic, who kneels on a path at sunrise.`,
   en: {
    title: `Saul is anointed king`,
@@ -362,6 +407,11 @@ window.addStories([
  },
  {
   id: 172,
+  pics: [
+   { img: "img/172a.jpg", h: 900, from: 0, alt: `An army with a proud king on a chariot stands outside a small walled town, and worried people look down from the wall.` },
+   { img: "img/172b.jpg", h: 900, from: 2, alt: `Saul, a very tall young man with a black beard and a dark red tunic, walks home from the field behind two oxen and looks at crying people.` },
+   { img: "img/172.jpg", h: 900, from: 3, alt: `Saul, a very tall man with a black beard and a dark red tunic, stands in front of a walled town at sunrise. Happy people run out of the gate and thank him.` }
+  ],
   alt: `Saul, a very tall man with a black beard and a dark red tunic, stands in front of a walled town at sunrise. Happy people run out of the gate and thank him.`,
   en: {
    title: `Saul rescues Jabesh`,
@@ -402,6 +452,11 @@ window.addStories([
  },
  {
   id: 173,
+  pics: [
+   { img: "img/173a.jpg", h: 900, from: 0, alt: `Old Samuel, with a long white beard and a brown cloak, stands in front of a big crowd and holds out his empty hands, and the people listen.` },
+   { img: "img/173.jpg", h: 900, from: 2, alt: `Old Samuel, with a long white beard and a brown cloak, lifts his hands and speaks to many people in a wheat field. Rain begins to fall from dark clouds, and the people look up in wonder.` },
+   { img: "img/173b.jpg", h: 900, from: 4, alt: `Old Samuel, with a long white beard and a brown cloak, prays with closed eyes at home by lamp light, and children sit next to him.` }
+  ],
   alt: `Old Samuel, with a long white beard and a brown cloak, lifts his hands and speaks to many people in a wheat field. Rain begins to fall from dark clouds, and the people look up in wonder.`,
   en: {
    title: `Samuel says goodbye`,
@@ -442,6 +497,11 @@ window.addStories([
  },
  {
   id: 174,
+  pics: [
+   { img: "img/174a.jpg", h: 900, from: 0, alt: `Frightened soldiers hide in caves and behind rocks and look out at a big army far away.` },
+   { img: "img/174.jpg", h: 900, from: 3, alt: `King Saul, with a black beard, a dark red robe and a gold crown, stands next to a smoking stone altar and looks worried. Old Samuel, with a long white beard and a brown cloak, comes to him with a serious face.` },
+   { img: "img/174b.jpg", h: 900, from: 4, alt: `Old Samuel, with a long white beard and a brown cloak, walks away on a road, and King Saul, with a black beard, a dark red robe and a gold crown, stands alone and looks after him.` }
+  ],
   alt: `King Saul, with a black beard, a dark red robe and a gold crown, stands next to a smoking stone altar and looks worried. Old Samuel, with a long white beard and a brown cloak, comes to him with a serious face.`,
   en: {
    title: `Saul doesn't wait`,
@@ -482,6 +542,11 @@ window.addStories([
  },
  {
   id: 175,
+  pics: [
+   { img: "img/175a.jpg", h: 900, from: 0, alt: `Jonathan, with a short brown beard and a yellow tunic, and a young helper look from behind a rock up at an enemy camp on a high cliff.` },
+   { img: "img/175.jpg", h: 900, from: 3, alt: `Jonathan, a young man with a short brown beard and a yellow tunic, climbs up a steep rock with his hands and feet. His helper climbs behind him, and soldiers look down from the top in surprise.` },
+   { img: "img/175b.jpg", h: 900, from: 4, alt: `The ground shakes, tents fall over, and soldiers run away in all directions from a hilltop camp.` }
+  ],
   alt: `Jonathan, a young man with a short brown beard and a yellow tunic, climbs up a steep rock with his hands and feet. His helper climbs behind him, and soldiers look down from the top in surprise.`,
   en: {
    title: `Jonathan's brave climb`,
@@ -522,6 +587,11 @@ window.addStories([
  },
  {
   id: 176,
+  pics: [
+   { img: "img/176a.jpg", h: 900, from: 0, alt: `King Saul, with a black beard, a dark red robe and a gold crown, rides on a horse in front of his soldiers through dry hills.` },
+   { img: "img/176b.jpg", h: 900, from: 2, alt: `King Saul, with a black beard, a dark red robe and a gold crown, points proudly at many fat sheep and cows, and old Samuel, with a long white beard and a brown cloak, holds his hand to his ear.` },
+   { img: "img/176.jpg", h: 900, from: 4, alt: `King Saul, with a black beard, a dark red robe and a gold crown, holds the torn corner of a brown cloak in his hand. Old Samuel, with a long white beard, turns away sadly, and many sheep and cows stand behind them.` }
+  ],
   alt: `King Saul, with a black beard, a dark red robe and a gold crown, holds the torn corner of a brown cloak in his hand. Old Samuel, with a long white beard, turns away sadly, and many sheep and cows stand behind them.`,
   en: {
    title: `Saul disobeys God`,
@@ -562,6 +632,11 @@ window.addStories([
  },
  {
   id: 177,
+  pics: [
+   { img: "img/177a.jpg", h: 900, from: 0, alt: `Old Samuel, with a long white beard and a brown cloak, looks at a tall strong young man in a red tunic, and a father with a grey beard stands next to them.` },
+   { img: "img/177b.jpg", h: 900, from: 3, alt: `Young David, with red-brown curly hair and a light blue tunic, sits on a green hill with sheep and plays with a little lamb.` },
+   { img: "img/177.jpg", h: 900, from: 4, alt: `Old Samuel, with a long white beard and a brown cloak, pours oil on the head of young David, a boy with red-brown curly hair and a light blue tunic. His father and his big brothers stand around and look surprised.` }
+  ],
   alt: `Old Samuel, with a long white beard and a brown cloak, pours oil on the head of young David, a boy with red-brown curly hair and a light blue tunic. His father and his big brothers stand around and look surprised.`,
   en: {
    title: `Samuel anoints young David`,
@@ -602,6 +677,11 @@ window.addStories([
  },
  {
   id: 178,
+  pics: [
+   { img: "img/178a.jpg", h: 900, from: 0, alt: `King Saul, with a black beard, a dark red robe and a gold crown, sits alone in a dark room and holds his head in his hands, and he looks sad.` },
+   { img: "img/178b.jpg", h: 900, from: 3, alt: `Young David, with red-brown curly hair and a light blue tunic, walks on a road with a donkey that carries bread, and a little goat walks with him.` },
+   { img: "img/178.jpg", h: 900, from: 4, alt: `Young David, with red-brown curly hair and a light blue tunic, sits on a cushion and plays a small harp. King Saul, with a black beard, a dark red robe and a gold crown, sits on a chair with his eyes closed and becomes calm.` }
+  ],
   alt: `Young David, with red-brown curly hair and a light blue tunic, sits on a cushion and plays a small harp. King Saul, with a black beard, a dark red robe and a gold crown, sits on a chair with his eyes closed and becomes calm.`,
   en: {
    title: `David plays the harp for Saul`,
@@ -642,6 +722,11 @@ window.addStories([
  },
  {
   id: 179,
+  pics: [
+   { img: "img/179a.jpg", h: 900, from: 0, alt: `Young David, with red-brown curly hair and a light blue tunic, brings a basket of bread and cheese to his big brothers in an army camp.` },
+   { img: "img/179b.jpg", h: 900, from: 2, alt: `Young David, with red-brown curly hair and a light blue tunic, wears armour and a helmet that are much too big for him, and King Saul, with a black beard, a dark red robe and a gold crown, looks at him.` },
+   { img: "img/179.jpg", h: 900, from: 3, alt: `Young David, with red-brown curly hair and a light blue tunic, stands in a green valley and swings a sling. Far in front of him stands the giant Goliath in bronze armour with a big shield, and two armies watch from the hills.` }
+  ],
   alt: `Young David, with red-brown curly hair and a light blue tunic, stands in a green valley and swings a sling. Far in front of him stands the giant Goliath in bronze armour with a big shield, and two armies watch from the hills.`,
   en: {
    title: `David and Goliath`,
@@ -682,6 +767,11 @@ window.addStories([
  },
  {
   id: 180,
+  pics: [
+   { img: "img/180a.jpg", h: 900, from: 0, alt: `Young David, with red-brown curly hair and a light blue tunic, stands in front of King Saul, with a black beard, a dark red robe and a gold crown, in a palace hall, and Jonathan, with a short brown beard and a yellow tunic, looks at David with a friendly smile.` },
+   { img: "img/180.jpg", h: 900, from: 2, alt: `Jonathan, a young man with a short brown beard and a yellow tunic, gives his fine coat and his bow to young David, who has red-brown curly hair and a light blue tunic. They smile at each other.` },
+   { img: "img/180b.jpg", h: 900, from: 4, alt: `Jonathan, with a short brown beard and a yellow tunic, and young David, with red-brown curly hair and a light blue tunic, laugh and practise with bows and arrows in a garden.` }
+  ],
   alt: `Jonathan, a young man with a short brown beard and a yellow tunic, gives his fine coat and his bow to young David, who has red-brown curly hair and a light blue tunic. They smile at each other.`,
   en: {
    title: `David and Jonathan become friends`,
