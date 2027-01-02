@@ -806,6 +806,11 @@ window.addStories([
  },
  {
   id: 146, img: "img/146.jpg", h: 900,
+  pics: [
+   { img: "img/146a.jpg", h: 900, from: 0, alt: `Families sit close together in a cave and look out, and men on camels ride away with bags of grain.` },
+   { img: "img/146.jpg", h: 900, from: 1, alt: `Gideon, a young man with a short black beard and a light brown tunic, beats wheat in a stone pit. A shining angel sits under a big oak tree and talks to him.` },
+   { img: "img/146b.jpg", h: 900, from: 3, alt: `Gideon, with a short black beard and a light brown tunic, steps back in wonder, and bright fire comes up from a rock with bread on it.` }
+  ],
   alt: `Gideon, a young man with a short black beard and a light brown tunic, beats wheat in a stone pit. A shining angel sits under a big oak tree and talks to him.`,
   en: {
    title: `Gideon is called`,
@@ -845,7 +850,12 @@ window.addStories([
   }
  },
  {
-  id: 147,
+  id: 147, img: "img/147.jpg", h: 900,
+  pics: [
+   { img: "img/147a.jpg", h: 900, from: 0, alt: `Gideon, with a short black beard and a light brown tunic, blows a ram's horn on a hill, and many men come to him.` },
+   { img: "img/147.jpg", h: 900, from: 2, alt: `Gideon, a young man with a short black beard and a light brown tunic, kneels on the ground at sunrise and squeezes water out of a white sheepskin into a bowl.` },
+   { img: "img/147b.jpg", h: 900, from: 4, alt: `Gideon, with a short black beard and a light brown tunic, holds up a dry white sheepskin and smiles, and the grass around him shines with dew.` }
+  ],
   alt: `Gideon, a young man with a short black beard and a light brown tunic, kneels on the ground at sunrise and squeezes water out of a white sheepskin into a bowl.`,
   en: {
    title: `Gideon's fleece`,
@@ -885,7 +895,12 @@ window.addStories([
   }
  },
  {
-  id: 148,
+  id: 148, img: "img/148.jpg", h: 900,
+  pics: [
+   { img: "img/148a.jpg", h: 900, from: 0, alt: `Gideon, with a short black beard and a light brown tunic, stands on a rock, and a great many men walk away home.` },
+   { img: "img/148b.jpg", h: 900, from: 1, alt: `Men drink water at a clear stream. Some hold water in their hands, and others kneel down, and Gideon, in a light brown tunic, watches them.` },
+   { img: "img/148.jpg", h: 900, from: 2, alt: `At night Gideon, in a light brown tunic, and his men stand on a hill with burning torches and blow horns. Broken clay jars lie at their feet, and many tents are in the valley below.` }
+  ],
   alt: `At night Gideon, in a light brown tunic, and his men stand on a hill with burning torches and blow horns. Broken clay jars lie at their feet, and many tents are in the valley below.`,
   en: {
    title: `Gideon's 300`,
@@ -925,7 +940,12 @@ window.addStories([
   }
  },
  {
-  id: 149,
+  id: 149, img: "img/149.jpg", h: 900,
+  pics: [
+   { img: "img/149a.jpg", h: 900, from: 0, alt: `Old Gideon, with a grey beard and a light brown robe, shakes his head kindly and holds up his hand, and men offer him a golden crown.` },
+   { img: "img/149.jpg", h: 900, from: 2, alt: `Young Jotham, in a light green tunic, stands high on a mountain and calls down to the people of a walled city. A small thorn bush grows among tall trees next to him.` },
+   { img: "img/149b.jpg", h: 900, from: 4, alt: `A tall round stone tower stands in a town under dark clouds, and worried people look out from the top.` }
+  ],
   alt: `Young Jotham, in a light green tunic, stands high on a mountain and calls down to the people of a walled city. A small thorn bush grows among tall trees next to him.`,
   en: {
    title: `Abimelech grabs power`,
@@ -965,7 +985,12 @@ window.addStories([
   }
  },
  {
-  id: 150,
+  id: 150, img: "img/150.jpg", h: 900,
+  pics: [
+   { img: "img/150a.jpg", h: 900, from: 0, alt: `Old Tola, with a white beard and a blue robe, sits at the door of his house on a green hill and helps two farmers to make peace.` },
+   { img: "img/150.jpg", h: 900, from: 3, alt: `Many young men ride on donkeys along a road between green hills and small villages. An old man with a grey beard and a purple robe rides in front and waves happily.` },
+   { img: "img/150b.jpg", h: 900, from: 4, alt: `Children play in a peaceful village with small stone houses, and mothers carry bread and water jars.` }
+  ],
   alt: `Many young men ride on donkeys along a road between green hills and small villages. An old man with a grey beard and a purple robe rides in front and waves happily.`,
   en: {
    title: `The judges Tola and Jair`,
@@ -1005,7 +1030,12 @@ window.addStories([
   }
  },
  {
-  id: 151,
+  id: 151, img: "img/151.jpg", h: 900,
+  pics: [
+   { img: "img/151a.jpg", h: 900, from: 0, alt: `Jephthah, a man with a black beard and a dark brown cloak, walks away from a house alone with a bag, and his brothers stand at the door.` },
+   { img: "img/151.jpg", h: 900, from: 3, alt: `A girl in a white dress dances out of the door of a stone house with a tambourine. Her father Jephthah, a soldier in a dark brown cloak, stops and holds his head in great sadness.` },
+   { img: "img/151b.jpg", h: 900, from: 4, alt: `A girl in a white dress sits with her friends on a green hill, and the friends hug her and comfort her.` }
+  ],
   alt: `A girl in a white dress dances out of the door of a stone house with a tambourine. Her father Jephthah, a soldier in a dark brown cloak, stops and holds his head in great sadness.`,
   en: {
    title: `Jephthah's promise`,
@@ -1045,7 +1075,12 @@ window.addStories([
   }
  },
  {
-  id: 152,
+  id: 152, img: "img/152.jpg", h: 900,
+  pics: [
+   { img: "img/152a.jpg", h: 900, from: 0, alt: `A father, a mother and two sons walk with bags and a donkey away from a dry field near a small town.` },
+   { img: "img/152.jpg", h: 900, from: 3, alt: `Ruth, a young woman with a blue scarf and a cream dress, hugs old Naomi, who wears a dark grey dress. They stand on a country road, and Orpah walks away in the other direction.` },
+   { img: "img/152b.jpg", h: 900, from: 4, alt: `Ruth, with a blue scarf and a cream dress, and old Naomi, in a dark grey dress, come to the gate of a small town near golden fields, and women greet them.` }
+  ],
   alt: `Ruth, a young woman with a blue scarf and a cream dress, hugs old Naomi, who wears a dark grey dress. They stand on a country road, and Orpah walks away in the other direction.`,
   en: {
    title: `Ruth stays with Naomi`,
@@ -1085,7 +1120,12 @@ window.addStories([
   }
  },
  {
-  id: 153,
+  id: 153, img: "img/153.jpg", h: 900,
+  pics: [
+   { img: "img/153a.jpg", h: 900, from: 0, alt: `Ruth, with a blue scarf and a cream dress, holds an empty basket and says goodbye to old Naomi, in a dark grey dress, at the door of a small house.` },
+   { img: "img/153.jpg", h: 900, from: 3, alt: `Ruth, with a blue scarf and a cream dress, picks up grain in a golden field. Boaz, a kind man with a dark beard and a dark green robe, greets her, and workers cut grain behind them.` },
+   { img: "img/153b.jpg", h: 900, from: 4, alt: `Ruth, with a blue scarf and a cream dress, puts down a big bag of grain at home, and old Naomi, in a dark grey dress, claps her hands for joy.` }
+  ],
   alt: `Ruth, with a blue scarf and a cream dress, picks up grain in a golden field. Boaz, a kind man with a dark beard and a dark green robe, greets her, and workers cut grain behind them.`,
   en: {
    title: `Ruth in Boaz's field`,
@@ -1125,7 +1165,12 @@ window.addStories([
   }
  },
  {
-  id: 154,
+  id: 154, img: "img/154.jpg", h: 900,
+  pics: [
+   { img: "img/154a.jpg", h: 900, from: 0, alt: `Old Naomi, in a dark grey dress, sits at a table and talks to Ruth, who wears a blue scarf and a cream dress, in warm evening light.` },
+   { img: "img/154.jpg", h: 900, from: 3, alt: `At night, Boaz, in a dark green robe, sits up next to a big pile of grain under the stars and talks kindly to Ruth, who wears a blue scarf and kneels on the ground.` },
+   { img: "img/154b.jpg", h: 900, from: 4, alt: `Ruth, with a blue scarf and a cream dress, comes home at sunrise with a big bundle of grain, and old Naomi, in a dark grey dress, opens the door.` }
+  ],
   alt: `At night, Boaz, in a dark green robe, sits up next to a big pile of grain under the stars and talks kindly to Ruth, who wears a blue scarf and kneels on the ground.`,
   en: {
    title: `Ruth at the threshing floor`,
@@ -1165,7 +1210,12 @@ window.addStories([
   }
  },
  {
-  id: 155,
+  id: 155, img: "img/155.jpg", h: 900,
+  pics: [
+   { img: "img/155a.jpg", h: 900, from: 0, alt: `Boaz, with a dark beard and a dark green robe, sits at a town gate with ten older men, and another man gives him a sandal.` },
+   { img: "img/155b.jpg", h: 900, from: 2, alt: `Ruth, in a white dress with flowers and a blue scarf, and Boaz, in a dark green robe, smile at their wedding, and people clap.` },
+   { img: "img/155.jpg", h: 900, from: 3, alt: `Old Naomi, in a dark grey dress, holds a baby boy on her lap and smiles. Ruth, with a blue scarf, and Boaz, in a dark green robe, stand next to her with joy.` }
+  ],
   alt: `Old Naomi, in a dark grey dress, holds a baby boy on her lap and smiles. Ruth, with a blue scarf, and Boaz, in a dark green robe, stand next to her with joy.`,
   en: {
    title: `Boaz marries Ruth`,
@@ -1205,7 +1255,12 @@ window.addStories([
   }
  },
  {
-  id: 156,
+  id: 156, img: "img/156.jpg", h: 900,
+  pics: [
+   { img: "img/156a.jpg", h: 900, from: 0, alt: `A grandmother sits on a rug with a long open scroll and shows it to three children by lamp light.` },
+   { img: "img/156.jpg", h: 900, from: 1, alt: `Ten men and boys stand in a long row on a green hill at sunset, from a very old man with a white beard on the left to a shepherd boy with a harp on the right.` },
+   { img: "img/156b.jpg", h: 900, from: 4, alt: `A baby sleeps in a manger with straw, and Mary in a blue dress and Joseph in a brown robe smile at him, and a star shines.` }
+  ],
   alt: `Ten men and boys stand in a long row on a green hill at sunset, from a very old man with a white beard on the left to a shepherd boy with a harp on the right.`,
   en: {
    title: `From Perez to David: the family line`,
@@ -1245,7 +1300,12 @@ window.addStories([
   }
  },
  {
-  id: 157,
+  id: 157, img: "img/157.jpg", h: 900,
+  pics: [
+   { img: "img/157a.jpg", h: 900, from: 0, alt: `The wife of Manoah, in a green dress and a white scarf, stands in a field and listens with wonder to a shining angel.` },
+   { img: "img/157.jpg", h: 900, from: 3, alt: `Manoah, a man with a brown beard, and his wife kneel on the ground next to a stone altar. A shining angel rises up in the flame, and they look at him in wonder.` },
+   { img: "img/157b.jpg", h: 900, from: 4, alt: `A mother in a green dress and a white scarf holds a baby boy with thick dark hair, and his father with a brown beard smiles at him.` }
+  ],
   alt: `Manoah, a man with a brown beard, and his wife kneel on the ground next to a stone altar. A shining angel rises up in the flame, and they look at him in wonder.`,
   en: {
    title: `Samson is born`,
@@ -1285,7 +1345,12 @@ window.addStories([
   }
  },
  {
-  id: 158,
+  id: 158, img: "img/158.jpg", h: 900,
+  pics: [
+   { img: "img/158a.jpg", h: 900, from: 0, alt: `Many people dance at a big wedding in a village square with flowers, lamps and musicians.` },
+   { img: "img/158b.jpg", h: 900, from: 3, alt: `An old man with a grey beard and a yellow robe sits with many grandchildren, and many donkeys stand under trees.` },
+   { img: "img/158.jpg", h: 900, from: 4, alt: `Three old men with grey beards, in a blue, a red and a yellow robe, sit under a tree at a village gate and talk to people. Young men on donkeys ride past.` }
+  ],
   alt: `Three old men with grey beards, in a blue, a red and a yellow robe, sit under a tree at a village gate and talk to people. Young men on donkeys ride past.`,
   en: {
    title: `Ibzan, Elon and Abdon`,
@@ -1325,7 +1390,12 @@ window.addStories([
   }
  },
  {
-  id: 159,
+  id: 159, img: "img/159.jpg", h: 900,
+  pics: [
+   { img: "img/159a.jpg", h: 900, from: 0, alt: `Samson, a strong young man with very long dark braids and a sand-coloured tunic, walks with his mother and father on a road between vineyards.` },
+   { img: "img/159.jpg", h: 900, from: 1, alt: `Samson, a strong young man with very long dark braids and a sand-coloured tunic, stands on a path between vineyards and faces a roaring lion without fear.` },
+   { img: "img/159b.jpg", h: 900, from: 2, alt: `Samson, with very long dark braids and a sand-coloured tunic, finds golden honeycomb with bees and tastes the honey with a smile.` }
+  ],
   alt: `Samson, a strong young man with very long dark braids and a sand-coloured tunic, stands on a path between vineyards and faces a roaring lion without fear.`,
   en: {
    title: `Samson and the lion`,
@@ -1365,7 +1435,12 @@ window.addStories([
   }
  },
  {
-  id: 160,
+  id: 160, img: "img/160.jpg", h: 900,
+  pics: [
+   { img: "img/160a.jpg", h: 900, from: 0, alt: `Samson, with very long dark braids and a sand-coloured tunic, stands at a closed wooden door and looks angry, and an old man shakes his head.` },
+   { img: "img/160b.jpg", h: 900, from: 3, alt: `Samson, with very long dark braids and a sand-coloured tunic, breaks thick ropes around his arms, and men with shields step back.` },
+   { img: "img/160.jpg", h: 900, from: 4, alt: `Samson, with very long dark braids and a sand-coloured tunic, kneels on dry ground and drinks clear water that flows from a rock. Foxes look at him from behind a bush.` }
+  ],
   alt: `Samson, with very long dark braids and a sand-coloured tunic, kneels on dry ground and drinks clear water that flows from a rock. Foxes look at him from behind a bush.`,
   en: {
    title: `Samson and the foxes`,
@@ -1405,7 +1480,12 @@ window.addStories([
   }
  },
  {
-  id: 161,
+  id: 161, img: "img/161.jpg", h: 900,
+  pics: [
+   { img: "img/161a.jpg", h: 900, from: 0, alt: `Delilah, a woman in a red dress, talks at her door to three men in rich robes, who show her a bag of silver coins.` },
+   { img: "img/161b.jpg", h: 900, from: 1, alt: `Samson, with very long dark braids and a sand-coloured tunic, sits on a rug and laughs, and strings fall off his arms, and Delilah, in a red dress, looks surprised.` },
+   { img: "img/161.jpg", h: 900, from: 3, alt: `Samson, with very long dark braids, sleeps with his head on a cushion next to Delilah, a woman in a red dress. She holds a bag of silver coins and looks at the door.` }
+  ],
   alt: `Samson, with very long dark braids, sleeps with his head on a cushion next to Delilah, a woman in a red dress. She holds a bag of silver coins and looks at the door.`,
   en: {
    title: `Samson and Delilah`,
@@ -1445,7 +1525,12 @@ window.addStories([
   }
  },
  {
-  id: 162,
+  id: 162, img: "img/162.jpg", h: 900,
+  pics: [
+   { img: "img/162a.jpg", h: 900, from: 0, alt: `Many people in a great stone hall with pillars laugh and feast at long tables, and a big stone statue stands at the back.` },
+   { img: "img/162b.jpg", h: 900, from: 1, alt: `A kind boy holds the hand of blind Samson, who has short dark hair, a cloth over his eyes and a sand-coloured tunic, and leads him to big stone pillars.` },
+   { img: "img/162.jpg", h: 900, from: 2, alt: `Blind Samson, with short dark hair, a cloth over his eyes and a sand-coloured tunic, stands between two big stone pillars and prays. Light falls on him from above.` }
+  ],
   alt: `Blind Samson, with short dark hair, a cloth over his eyes and a sand-coloured tunic, stands between two big stone pillars and prays. Light falls on him from above.`,
   en: {
    title: `Samson's last push`,
